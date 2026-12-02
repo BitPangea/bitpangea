@@ -5,7 +5,7 @@
 **The Atlas · The Architecture · Foundational Survey Fabric · Conformance**  
 **Section:** 02 — Mandatory Core  
 **Scope:** Required Canonical Compatibility  
-**Status:** Candidate Mandatory Core Defined for Executable Conformance  
+**Status:** Adopted Mandatory Core — Executable Conformance Obligations  
 **Governing Specification:** FSF-SPEC-1.0 — canonically adopted Mandatory Core; this document does not independently certify implementation conformance.
 
 This directory contains **Conformance Section 02 — Mandatory Core** for the BitPangea **Foundational Survey Fabric**.
@@ -60,9 +60,9 @@ They may not substitute for it.
 
 The original page correctly defined the Mandatory Core in principle, but its exact proof surface remained abstract because the governing Specification was not yet sufficiently integrated.
 
-That has changed for the solved candidate profile.
+That has changed for the adopted Mandatory Core profile.
 
-Specification Sections 01–07 now define deterministic candidate behavior for:
+Specification Sections 01–07 now define deterministic adopted core behavior for:
 
 ```text
 CRPC
@@ -81,7 +81,7 @@ deterministic canonical output
 
 Therefore the Mandatory Core can now be defined concretely enough for executable Conformance work.
 
-Day #126 lineage reconciliation also makes the identity boundary explicit:
+The Canonical Adoption Act also makes the identity boundary explicit:
 
 ```text
 mathematical identity
@@ -94,9 +94,9 @@ Mandatory Core proof may compare governed representations, formats, or Specifica
 
 ---
 
-## Candidate Mandatory Core Scope
+## Adopted Mandatory Core Scope
 
-The current candidate Mandatory Core includes at minimum:
+The current adopted Mandatory Core includes at minimum:
 
 ```text
 CRPC parsing and normalization
@@ -207,7 +207,7 @@ Examples of invalidity may include:
 
 - malformed CRPC;
 - invalid denominator form;
-- coordinate outside the governed Survey Domain under the applicable parameterized or adopted Domain-capacity rule;
+- coordinate outside the governed Survey Domain under the adopted Domain-capacity rule;
 - zero-length Segment;
 - invalid SCPE;
 - self-intersection;
@@ -333,7 +333,7 @@ For the current machine-interchange profile:
 FSF-CJSON-1.0
 ```
 
-is the candidate canonical format.
+is the adopted canonical format.
 
 A Mandatory Core implementation claiming serialization conformance must satisfy its governing rules, including:
 
@@ -418,7 +418,7 @@ It shall not require:
 
 The Mandatory Core shall not claim canonical support for unresolved Specification mathematics.
 
-For Survey Domain behavior, **FMD-04A — Survey Domain Geometry / Boundary** is candidate-resolved and may be tested parametrically through:
+For Survey Domain behavior, **FMD-04A — Survey Domain Geometry / Boundary** is resolved; the symbolic form of the adopted Domain is:
 
 ```text
 D_H = {(x,y) : -H ≤ x ≤ H and -H ≤ y ≤ H}
@@ -533,7 +533,7 @@ The previous page already correctly established:
 
 Those principles remain.
 
-The substantive change is that the integrated Specification now provides enough exact mathematics to state the present candidate Mandatory Core explicitly.
+The substantive change is that the integrated Specification now provides enough exact mathematics to state the present adopted Mandatory Core explicitly.
 
 The previous wording that the exact core must wait generally for completion of the Specification is therefore no longer correct for the solved profile.
 
@@ -559,8 +559,7 @@ complete test inventory
 test-to-Specification traceability
 test-to-Requirements traceability
 formal conformance declaration syntax
-final FSF Specification identity / version-succession governance
-incompatible-transition / migration governance if ever required
+transition-specific migration rules if ever authorized under Adoption Act §4
 complexity/resource-limit policy
 provisional implementation policy, if retained
 optional future profiles
@@ -587,7 +586,7 @@ FOUNDATIONAL SURVEY FABRIC — CONFORMANCE
 SECTION 02 — MANDATORY CORE
 
 REQUIREMENTS FINDING #84 — DIRECTLY REALIZED
-CANDIDATE MANDATORY CORE — NOW EXPLICIT
+ADOPTED MANDATORY CORE — REQUIRED
 CRPC — REQUIRED
 POINT / SEGMENT / SCPE — REQUIRED
 ADOPTED NUMERICAL DOMAIN VALIDATION — REQUIRED

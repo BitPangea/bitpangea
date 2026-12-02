@@ -97,7 +97,7 @@ blockquote{margin:36px 0;padding:30px 36px;border-left:3px solid #d4a938;backgro
   The <strong>Mandatory Core</strong> is the direct conformance realization of Requirements Finding #84. It establishes that Foundational Survey Fabric compatibility cannot be defined by selective support for convenient portions of the Specification.
 </p>
 <p>
-  The integrated Specification now makes the current candidate Mandatory Core concrete enough to test. The solved profile includes exact CRPC coordinates, canonical frame interpretation, Point / Segment / SCPE geometry, exact predicates, deterministic normalization, FSF-CJSON-1.0 interchange, ECEM precision semantics, exact-or-invalid behavior, and implementation-independent canonical output.
+  The integrated Specification now makes the current adopted Mandatory Core concrete enough to test. The solved profile includes exact CRPC coordinates, canonical frame interpretation, Point / Segment / SCPE geometry, exact predicates, deterministic normalization, FSF-CJSON-1.0 interchange, ECEM precision semantics, exact-or-invalid behavior, and implementation-independent canonical output.
 </p>
 <p>
   The Mandatory Core applies only where the governing Specification is actually defined. Open mathematical gates remain outside canonical conformance until the Specification formally resolves them.
@@ -116,7 +116,7 @@ blockquote{margin:36px 0;padding:30px 36px;border-left:3px solid #d4a938;backgro
   <div class="spec-label">02.0 · Integrated Specification Standing</div>
   <h2>The Mandatory Core Is Now Testable</h2>
   <p>
-    Specification Sections 01–07 now define a deterministic candidate profile sufficient to establish a concrete Mandatory Core for executable Conformance work.
+    Specification Sections 01–07 now define a deterministic adopted core profile sufficient to establish a concrete Mandatory Core for executable Conformance work.
   </p>
   <p>
     Conformance shall test the solved Specification profile exactly as written. It shall not infer, regularize, approximate, or privately define behavior for capabilities whose canonical semantics remain open.
@@ -127,7 +127,7 @@ blockquote{margin:36px 0;padding:30px 36px;border-left:3px solid #d4a938;backgro
   <div class="spec-label">02.1 · Purpose of the Mandatory Core</div>
   <h2>Establish the Minimum Claim of Compatibility</h2>
   <p>
-    The Mandatory Core defines the minimum canonical capabilities and behaviors every implementation must demonstrate before claiming compatibility with the current Foundational Survey Fabric candidate profile.
+    The Mandatory Core defines the minimum canonical capabilities and behaviors every implementation must demonstrate before claiming compatibility with the current Foundational Survey Fabric Mandatory Core.
   </p>
   <p>
     An implementation that fails any required Mandatory Core behavior shall not claim full compatibility with that profile, regardless of how many optional features or higher-layer capabilities it provides.
@@ -136,10 +136,10 @@ blockquote{margin:36px 0;padding:30px 36px;border-left:3px solid #d4a938;backgro
 
 <section class="spec-card">
   <div class="spec-label">02.2 · Mandatory Core Scope</div>
-  <h2>The Solved Candidate Profile Must Be Implemented as One Body</h2>
+  <h2>The Adopted Mandatory Core Must Be Implemented as One Body</h2>
   <p>
-    The current candidate Mandatory Core includes at minimum:
-    <strong>CRPC parsing and normalization; canonical frame interpretation; Point validation; parameterized Survey Domain validation under D<sub>H</sub>; Segment validation; SCPE validation; exact geometry predicates; canonical geometry normalization; canonical validity-state behavior; FSF-CJSON-1.0 parsing and serialization; ECEM-compatible precision behavior; no silent snapping; deterministic canonical results; and independent reproducibility.</strong>
+    The current adopted Mandatory Core includes at minimum:
+    <strong>CRPC parsing and normalization; canonical frame interpretation; Point validation; exact Survey Domain validation under adopted H = 1,000,000 Pang; Segment validation; SCPE validation; exact geometry predicates; canonical geometry normalization; canonical validity-state behavior; FSF-CJSON-1.0 parsing and serialization; ECEM-compatible precision behavior; no silent snapping; deterministic canonical results; and independent reproducibility.</strong>
   </p>
   <p>
     These capabilities form one common foundational proof surface. Selective success does not establish Mandatory Core conformance.
@@ -179,7 +179,7 @@ blockquote{margin:36px 0;padding:30px 36px;border-left:3px solid #d4a938;backgro
     <strong>canonical valid</strong>, <strong>valid noncanonical</strong>, and <strong>invalid</strong>.
   </p>
   <p>
-    Invalid conditions may include malformed CRPC values, coordinates outside the governed Survey Domain under the applicable parameterized or adopted Domain-capacity rule, zero-length Segments, invalid or self-intersecting SCPEs, unsupported operation results, malformed canonical serialization, and other failures defined by the integrated Specification.
+    Invalid conditions may include malformed CRPC values, coordinates outside the governed Survey Domain under the adopted Domain-capacity rule, zero-length Segments, invalid or self-intersecting SCPEs, unsupported operation results, malformed canonical serialization, and other failures defined by the integrated Specification.
   </p>
   <p>
     Invalid input shall not be silently repaired, guessed, rounded, snapped, or reinterpreted into canonical truth.
@@ -342,7 +342,7 @@ blockquote{margin:36px 0;padding:30px 36px;border-left:3px solid #d4a938;backgro
   <div class="spec-label">02.17 · Failure of the Mandatory Core</div>
   <h2>Core Failure Prevents Compatibility Claim</h2>
   <p>
-    Failure of any required Mandatory Core behavior shall prevent an implementation from claiming full Foundational Survey Fabric compatibility with the candidate Mandatory Core profile.
+    Failure of any required Mandatory Core behavior shall prevent an implementation from claiming full Foundational Survey Fabric compatibility with the adopted Mandatory Core profile.
   </p>
   <p>
     Examples include accepting invalid input, producing noncanonical geometry after required normalization, returning an incorrect exact predicate result, emitting incorrect canonical bytes, silently snapping a coordinate, or disagreeing with required cross-implementation results.
@@ -354,15 +354,15 @@ blockquote{margin:36px 0;padding:30px 36px;border-left:3px solid #d4a938;backgro
 
 <div class="status-grid">
   <div class="status-card">
-    <h3>Candidate Mandatory Core Now Defined</h3>
+    <h3>Adopted Mandatory Core</h3>
     <p>
-      CRPC; canonical frame interpretation; Point / Segment / SCPE validation; parameterized Survey Domain validation under D<sub>H</sub>; exact core predicates; deterministic normalization; ECEM precision semantics; valid / valid-noncanonical / invalid behavior; no silent snapping; FSF-CJSON-1.0; deterministic canonical output; executable proof; independent reproducibility.
+      CRPC; canonical frame interpretation; Point / Segment / SCPE validation; exact Survey Domain validation under adopted H = 1,000,000 Pang; exact core predicates; deterministic normalization; ECEM precision semantics; valid / valid-noncanonical / invalid behavior; no silent snapping; FSF-CJSON-1.0; deterministic canonical output; executable proof; independent reproducibility.
     </p>
   </div>
   <div class="status-card">
     <h3>Still Open in Conformance</h3>
     <p>
-      final canonical test identifiers; complete test inventory; exact mapping of every Requirement and Specification clause to tests; formal claim/declaration syntax; complexity/resource-limit policy; provisional-status policy if one is retained; optional future profiles; incompatible-transition / migration governance if ever required; and treatment of Specification capabilities whose mathematics remain open.
+      final canonical test identifiers; complete test inventory; exact mapping of every Requirement and Specification clause to tests; formal claim/declaration syntax; complexity/resource-limit policy; provisional-status policy if one is retained; optional future profiles; transition-specific migration rules if ever authorized under Adoption Act §4; and treatment of Specification capabilities whose mathematics remain open.
     </p>
   </div>
 </div>
@@ -371,7 +371,7 @@ blockquote{margin:36px 0;padding:30px 36px;border-left:3px solid #d4a938;backgro
   <div class="spec-label">Conformance Integration Standing</div>
   <h2>The Mandatory Core Has Crossed From Principle to Executable Scope</h2>
   <p>
-    The original section correctly established Finding #84 as requiring one common minimum conformance core. The integrated Specification now provides enough deterministic mathematics to identify the present candidate Mandatory Core explicitly.
+    The original section correctly established Finding #84 as requiring one common minimum conformance core. The integrated Specification now provides enough deterministic mathematics to identify the present adopted Mandatory Core explicitly.
   </p>
   <p>
     This section still does not finalize every future FSF capability, every test identifier, or every declaration mechanism. It defines the current mandatory proof surface while preserving open Specification gates outside canonical conformance.
