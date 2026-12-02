@@ -4,7 +4,7 @@ Baseline: dd9042a85d9a9845c2a872af02dd14edbf041251. Draft assessment, not new au
 
 ## Governing sources
 
-Adoption Act blob b53e9f0accb3f41a864cfad0e76ea8482f34237 §§1–9; Specification 04 README blob 34d6bcb6f813e5573c527950fbc3c9fbb61c5547; Specification 05 README (consulted, full output not retained); Conformance 02 README blob 72faa0ca7e5bd5c6626c4e224eb5a38ed5e4583b; FMD06 blob d35b2943d4586d59c604f8bbd2810762dec51195; shared doctrine blob 58999ae3d967d0ed80b0d580864a57912360a23e; SG Requirements blob 76780dbfcb6815cc3b3b10812c1ab797b04adb52.
+Adoption Act blob b53e9f0accb3f41a864cfad0e716ea8482f34237 §§1–9; Specification 04 README blob 34d6bcb6f813e5573c527950fbc3c9fbb61c5547; Specification 05 README (consulted, full output not retained); Conformance 02 README blob 72faa0ca7e5bd5c6626c4e224eb5a38ed5e4583b; FMD06 blob d35b2943d4586d59c604f8bbd2810762dec51195; shared doctrine blob 58999ae3d967d0ed80b0d580864a57912360a23e; SG Requirements blob 76780dbfcb6815cc3b3b10812c1ab797b04adb52.
 
 ## Findings
 

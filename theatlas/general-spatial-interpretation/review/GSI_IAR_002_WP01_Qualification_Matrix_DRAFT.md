@@ -4,7 +4,7 @@ Baseline: cb4fbb702f527a5b968962ec0d58f4b5af0cea15. GSI-IAR-002 findings IAR2-01
 
 | ID | Qualification obligation | Evidence at pinned baseline | Standing / independent reviewer task |
 |---|---|---|---|
-| N01 | Establish adopted authority and precedence | Adoption Act b53e9f0accb3f41a864cfad0e76ea8482f34237 §§3,6,7,9; Source Register d3e4bda83d630c5008b896f031caf1cf4073a8f4 | Established in development; verify adoption scope, reservations and succession against original Act |
+| N01 | Establish adopted authority and precedence | Adoption Act b53e9f0accb3f41a864cfad0e716ea8482f34237 §§3,6,7,9; Source Register d3e4bda83d630c5008b896f031caf1cf4073a8f4 | Established in development; verify adoption scope, reservations and succession against original Act |
 | N02 | Reconcile active Specification sections 01–07 and paired HTML | Standing Assessment 92414c5d5f9a94722bd125e40169588518517bba; Post-Remediation Screening 390e639d1a08596c77247628a6e9b0a8ca1a4f98 | Targeted remediation recorded; compare every governing passage and paired presentation |
 | N03 | Domain and capacity | Act §§6,9; H=1,000,000 Pang; D=[-1,000,000,+1,000,000]^2; P=[-500,000,+500,000]^2; FMD04A/B resolved | Verify active domain statements, boundary examples and no new mathematical rule |
 | N04 | Propagation and framework standing | Step11 assessment a47e916e30728bca5351e3bc042ed1e90322915a; Framework Screening db169a5252f4a75ca7e253e39f9ba2f314437295 | Archived corrections not safe wholesale replacements; verify active 22 Conformance and 26 Vector documents; targeted screening is not semantic equivalence |

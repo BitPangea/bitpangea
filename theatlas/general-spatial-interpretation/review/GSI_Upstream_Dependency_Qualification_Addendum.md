@@ -6,7 +6,7 @@ Preserves the original GSI_Upstream_Dependency_Qualification_DRAFT.md (blob cb69
 
 ## S02 — Typed dependency boundary
 
-FMD06 blob d35b2943d4586d59c604f8bbd2810762dec51195 §1 explicitly lists twelve minimum executable behaviors. Adoption Act blob b53e9f0accb3f41a864cfad0e76ea8482f34237 §§6–9 adopts exact core predicates, not arbitrary combinations. FMD06 remains historical; its pre-adoption standing is superseded only within the adopted core.
+FMD06 blob d35b2943d4586d59c604f8bbd2810762dec51195 §1 explicitly lists twelve minimum executable behaviors. Adoption Act blob b53e9f0accb3f41a864cfad0e716ea8482f34237 §§6–9 adopts exact core predicates, not arbitrary combinations. FMD06 remains historical; its pre-adoption standing is superseded only within the adopted core.
 
 | Behavior | Dependency disposition |
 |---|---|

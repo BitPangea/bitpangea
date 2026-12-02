@@ -5,7 +5,7 @@
 
 ## Authority
 
-FSF-SPEC-1.0 Adoption Act §§3,6,7,9 governs adopted core and reserved scope (blob b53e9f0accb3f41a864cfad0e76ea8482f34237). FMD-06 (blob d35b2943d4586d59c604f8bbd2810762dec51195) defines exact predicates. Conformance/02-mandatory-core/README.md (blob 94191340ba0fef65880e785021d54b5dbe74d62b) enumerates proof families, not unrestricted type combinations. SG Requirements SG-DOWN-01 and SG-UP-03 prohibit parallel Survey semantics and independent World membership.
+FSF-SPEC-1.0 Adoption Act §§3,6,7,9 governs adopted core and reserved scope (blob b53e9f0accb3f41a864cfad0e716ea8482f34237). FMD-06 (blob d35b2943d4586d59c604f8bbd2810762dec51195) defines exact predicates. Conformance/02-mandatory-core/README.md (blob 94191340ba0fef65880e785021d54b5dbe74d62b) enumerates proof families, not unrestricted type combinations. SG Requirements SG-DOWN-01 and SG-UP-03 prohibit parallel Survey semantics and independent World membership.
 
 ## Typed inventory
 
