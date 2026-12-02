@@ -6,7 +6,7 @@
 **Section:** 01 — Conformance Classes  
 **Scope:** Compatibility  
 **Status:** Integrated Specification Core Reflected  
-**Canonical Adoption:** Not yet performed
+**Governing Specification:** FSF-SPEC-1.0 — canonically adopted Mandatory Core; this document does not independently certify implementation conformance.
 
 This directory contains **Conformance Section 01 — Conformance Classes** for the BitPangea **Foundational Survey Fabric**.
 
@@ -247,7 +247,7 @@ is the candidate canonical serialization format.
 
 A serialization conformance claim must identify it explicitly.
 
-The final top-level FSF Specification identifier syntax remains open and must not be invented by Conformance.
+The adopted top-level Specification identifier is FSF-SPEC-1.0 (Canonical Adoption Act §§1–2).
 
 ---
 

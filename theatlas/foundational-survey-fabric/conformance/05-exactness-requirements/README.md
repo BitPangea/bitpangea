@@ -6,7 +6,7 @@
 **Section:** 05 — Exactness Requirements  
 **Scope:** Canonical Precision and Determinism  
 **Status:** Integrated Specification Core Reflected  
-**Canonical Adoption:** Not yet performed
+**Governing Specification:** FSF-SPEC-1.0 — canonically adopted Mandatory Core; this document does not independently certify implementation conformance.
 
 This directory contains **Conformance Section 05 — Exactness Requirements** for the BitPangea **Foundational Survey Fabric**.
 
@@ -534,7 +534,7 @@ CROSS-IMPLEMENTATION EXACTNESS — REQUIRED
 GENERAL DISTANCE / PATH-LENGTH SCALAR — OPEN
 ARBITRARY ROTATION EXACTNESS — OPEN
 OPTIMIZATION PROOF RULES — OPEN
-CANONICAL ADOPTION — NOT YET PERFORMED
+GOVERNING SPECIFICATION — FSF-SPEC-1.0 ADOPTED MANDATORY CORE
 ```
 
 ---

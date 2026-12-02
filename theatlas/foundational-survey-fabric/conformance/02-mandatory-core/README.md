@@ -6,7 +6,7 @@
 **Section:** 02 — Mandatory Core  
 **Scope:** Required Canonical Compatibility  
 **Status:** Candidate Mandatory Core Defined for Executable Conformance  
-**Canonical Adoption:** Not yet performed
+**Governing Specification:** FSF-SPEC-1.0 — canonically adopted Mandatory Core; this document does not independently certify implementation conformance.
 
 This directory contains **Conformance Section 02 — Mandatory Core** for the BitPangea **Foundational Survey Fabric**.
 
@@ -364,7 +364,7 @@ FSF-CJSON-1.0
 
 where applicable.
 
-The final top-level FSF Specification identifier syntax remains open.
+The adopted top-level Specification identifier is FSF-SPEC-1.0 (Canonical Adoption Act §§1–2).
 
 Conformance must not invent it.
 
@@ -605,7 +605,7 @@ MATHEMATICAL / REPRESENTATION / FORMAT / SPECIFICATION IDENTITY SEPARATION — R
 OPEN SPECIFICATION MATHEMATICS — EXCLUDED FROM CANONICAL CONFORMANCE
 FINAL TEST INVENTORY — OPEN
 FORMAL CLAIM SYNTAX — OPEN
-CANONICAL ADOPTION — NOT YET PERFORMED
+GOVERNING SPECIFICATION — FSF-SPEC-1.0 ADOPTED MANDATORY CORE
 ```
 
 ---

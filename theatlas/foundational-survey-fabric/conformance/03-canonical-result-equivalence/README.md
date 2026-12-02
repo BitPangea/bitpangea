@@ -6,7 +6,7 @@
 **Section:** 03 — Canonical Result Equivalence  
 **Scope:** Independent Result Reproducibility  
 **Status:** Integrated Specification Core Reflected  
-**Canonical Adoption:** Not yet performed
+**Governing Specification:** FSF-SPEC-1.0 — canonically adopted Mandatory Core; this document does not independently certify implementation conformance.
 
 This directory contains **Conformance Section 03 — Canonical Result Equivalence** for the BitPangea **Foundational Survey Fabric**.
 
@@ -588,7 +588,7 @@ OPEN SPECIFICATION MATHEMATICS — OUTSIDE CANONICAL EQUIVALENCE
 FINAL COMPARISON HARNESS — OPEN
 FORMAL ERROR TAXONOMY — OPEN
 CROSS-VERSION POLICY — OPEN
-CANONICAL ADOPTION — NOT YET PERFORMED
+GOVERNING SPECIFICATION — FSF-SPEC-1.0 ADOPTED MANDATORY CORE
 ```
 
 ---

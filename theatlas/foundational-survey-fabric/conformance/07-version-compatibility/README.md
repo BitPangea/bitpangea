@@ -6,7 +6,7 @@
 **Section:** 07 — Version Compatibility  
 **Scope:** Specification Evolution Compatibility  
 **Status:** Candidate Compatibility Baseline Defined  
-**Canonical Adoption:** Not yet performed
+**Governing Specification:** FSF-SPEC-1.0 — canonically adopted Mandatory Core; this document does not independently certify implementation conformance.
 
 This directory contains **Conformance Section 07 — Version Compatibility** for the BitPangea **Foundational Survey Fabric**.
 
@@ -108,7 +108,7 @@ FSF-CJSON-1.0
 
 should be identified explicitly.
 
-The final top-level FSF Specification identifier syntax remains open.
+The adopted top-level Specification identifier is FSF-SPEC-1.0 (Canonical Adoption Act §§1–2).
 
 Conformance must not invent it.
 
@@ -570,7 +570,7 @@ COMPATIBILITY MATRIX — OPEN
 TRANSITION DECLARATION SYNTAX — OPEN
 DEPRECATION POLICY — OPEN
 FUTURE FORMAT COMPATIBILITY RULES — OPEN
-CANONICAL ADOPTION — NOT YET PERFORMED
+GOVERNING SPECIFICATION — FSF-SPEC-1.0 ADOPTED MANDATORY CORE
 ```
 
 ---

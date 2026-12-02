@@ -6,7 +6,7 @@
 **Section:** 04 — Validation Behavior  
 **Scope:** Canonical Input Classification  
 **Status:** Integrated Specification Core Reflected  
-**Canonical Adoption:** Not yet performed
+**Governing Specification:** FSF-SPEC-1.0 — canonically adopted Mandatory Core; this document does not independently certify implementation conformance.
 
 This directory contains **Conformance Section 04 — Validation Behavior** for the BitPangea **Foundational Survey Fabric**.
 
@@ -594,7 +594,7 @@ OPEN SPECIFICATION MATHEMATICS — OUTSIDE CANONICAL VALIDATION
 
 FINAL ERROR TAXONOMY — OPEN
 FORMAL VALIDATION CODES — OPEN
-CANONICAL ADOPTION — NOT YET PERFORMED
+GOVERNING SPECIFICATION — FSF-SPEC-1.0 ADOPTED MANDATORY CORE
 ```
 
 ---

@@ -6,7 +6,7 @@
 **Section:** 10 — Conformance Report / Conformance Declaration  
 **Scope:** Formal Compatibility Evidence  
 **Status:** Candidate Evidence Model Defined  
-**Canonical Adoption:** Not yet performed
+**Governing Specification:** FSF-SPEC-1.0 — canonically adopted Mandatory Core; this document does not independently certify implementation conformance.
 
 This directory contains **Conformance Section 10 — Conformance Report / Conformance Declaration** for the BitPangea **Foundational Survey Fabric**.
 
@@ -142,7 +142,7 @@ FSF-CJSON-1.0
 
 should be identified explicitly.
 
-The final top-level FSF Specification identifier syntax remains open.
+The adopted top-level Specification identifier is FSF-SPEC-1.0 (Canonical Adoption Act §§1–2).
 
 ---
 
@@ -631,7 +631,7 @@ FINAL REPORT SCHEMA — OPEN
 FINAL DECLARATION SCHEMA — OPEN
 FINAL STATUS VOCABULARY — OPEN
 PUBLICATION / CERTIFICATION LIFECYCLE — OPEN
-CANONICAL ADOPTION — NOT YET PERFORMED
+GOVERNING SPECIFICATION — FSF-SPEC-1.0 ADOPTED MANDATORY CORE
 ```
 
 ---

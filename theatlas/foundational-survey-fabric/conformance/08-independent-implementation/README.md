@@ -6,7 +6,7 @@
 **Section:** 08 — Independent Implementation Requirement  
 **Scope:** Reproducibility Without Dependency  
 **Status:** Candidate Independent-Proof Surface Defined  
-**Canonical Adoption:** Not yet performed
+**Governing Specification:** FSF-SPEC-1.0 — canonically adopted Mandatory Core; this document does not independently certify implementation conformance.
 
 This directory contains **Conformance Section 08 — Independent Implementation Requirement** for the BitPangea **Foundational Survey Fabric**.
 
@@ -550,7 +550,7 @@ MINIMUM IMPLEMENTATION COUNT — OPEN
 EVALUATOR-INDEPENDENCE RULES — OPEN
 FORMAL CERTIFICATION PROCEDURE — OPEN
 INDEPENDENCE TEST SUITE — OPEN
-CANONICAL ADOPTION — NOT YET PERFORMED
+GOVERNING SPECIFICATION — FSF-SPEC-1.0 ADOPTED MANDATORY CORE
 ```
 
 ---

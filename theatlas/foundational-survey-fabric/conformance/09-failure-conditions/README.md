@@ -6,7 +6,7 @@
 **Section:** 09 — Failure Conditions  
 **Scope:** Conditions That Defeat Compatibility  
 **Status:** Integrated Specification Core Reflected  
-**Canonical Adoption:** Not yet performed
+**Governing Specification:** FSF-SPEC-1.0 — canonically adopted Mandatory Core; this document does not independently certify implementation conformance.
 
 This directory contains **Conformance Section 09 — Failure Conditions** for the BitPangea **Foundational Survey Fabric**.
 
@@ -622,7 +622,7 @@ FINAL FAILURE CODES — OPEN
 SEVERITY MODEL — OPEN
 RETEST / REMEDIATION PROCEDURE — OPEN
 MACHINE-READABLE FAILURE REPORT — OPEN
-CANONICAL ADOPTION — NOT YET PERFORMED
+GOVERNING SPECIFICATION — FSF-SPEC-1.0 ADOPTED MANDATORY CORE
 ```
 
 ---

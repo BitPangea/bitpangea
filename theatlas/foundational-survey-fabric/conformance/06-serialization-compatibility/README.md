@@ -6,7 +6,7 @@
 **Section:** 06 — Serialization Compatibility  
 **Scope:** Canonical Interchange Compatibility  
 **Status:** FSF-CJSON-1.0 Candidate Profile Integrated  
-**Canonical Adoption:** Not yet performed
+**Governing Specification:** FSF-SPEC-1.0 — canonically adopted Mandatory Core; this document does not independently certify implementation conformance.
 
 This directory contains **Conformance Section 06 — Serialization Compatibility** for the BitPangea **Foundational Survey Fabric**.
 
@@ -412,7 +412,7 @@ FSF-CJSON-1.0
 
 A serialization conformance claim should identify it explicitly.
 
-The final top-level FSF Specification identifier remains open.
+The adopted top-level Specification identifier is FSF-SPEC-1.0 (Canonical Adoption Act §§1–2).
 
 Format identity identifies the governing representation.
 
@@ -649,7 +649,7 @@ FORMAL SPECIFICATION VERSION SUCCESSION — OPEN
 CROSS-VERSION COMPATIBILITY SYNTAX — OPEN
 INCOMPATIBLE-TRANSITION / MIGRATION GOVERNANCE — OPEN IF EVER REQUIRED
 FUTURE NORMATIVE ENCODING GOVERNANCE — OPEN
-CANONICAL ADOPTION — NOT YET PERFORMED
+GOVERNING SPECIFICATION — FSF-SPEC-1.0 ADOPTED MANDATORY CORE
 ```
 
 ---
