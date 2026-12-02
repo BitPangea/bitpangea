@@ -1,0 +1,9 @@
+# Reconstruction 1.4 — development qualification (DRAFT)
+
+WP02 remains OPEN pending independent qualification. Parent 6787dd65576d4e31faf71cc24ab6233958baa0d9; prior versions preserved. Both tested source blobs match the new repository blobs exactly.
+
+R13-F01: lstat regular-file validation before open plus fstat descriptor check and bounded read; directory replacement now exits 2 in both implementations. R13-F02: common maximum 128 simultaneously open containers; 128 and 129 populated and empty array cases tested. R13-F03: reject numeric tokens that convert to non-finite binary64 magnitude and reject unpaired surrogate code points in keys and strings. Valid surrogate pairs accepted. This local frozen-instance parser policy is not an amendment of FSF-CJSON or SG-CJSON and does not promise exact or identical arbitrary JSON number representations (Python integers remain exact; JavaScript numbers may round). Coordinates are exact CRPC strings.
+
+Local regression: syntax 2/2; positive 2/2; membership 14/14; 39/39 negative scenarios in both runtimes with expected exit categories and empty stdout; parser cases 31/31 in both; optimized Python positive and mutation rejection passed; eight local input blob identities unchanged. Version 1.3 evidence summary records its category and parser discrepancies separately. Both summaries record SHA-256 of raw evidence and harness retained locally; they are not raw evidence files or a substitute for independent rerun.
+
+Supported environment remains trusted quiescent Linux local filesystem. No adversarial concurrent replacement claim. Privileged local execution; unprivileged permission behavior and independent qualification pending. Same underlying exact membership algorithm, not independent mathematical proof. No canonical artifacts or governing specifications changed. Formal GSI adoption HOLD.
