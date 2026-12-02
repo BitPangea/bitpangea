@@ -1,0 +1,3 @@
+# Reconstruction 1.1 candidates
+
+Development only; NOT TESTED. Six frozen Git blob pins plus four manifest SHA-256 checks. Original mathematical bodies retained. Trusted quiescent local directory only; concurrent parent-directory replacement not defended. POSIX no-follow required; unsupported platforms fail. Node duplicate-key mutations rejected by exact byte pins, not a general duplicate-aware parser; contract gap. Failure categories currently not structured; JS geometry checks not yet brought to Python parity. Manifest trust anchor is Git SHA-1; stronger independent SHA-256 pin recommended before qualification. No production or historical files modified. Next run syntax, positive and adversarial tests and close contract gaps. No adoption.
