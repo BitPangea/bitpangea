@@ -6,7 +6,7 @@
 **Section:** 10 — Serialization Vectors  
 **Scope:** FSF-CJSON-1.0, Canonical Object Encoding, Parsing, Round-Trip, Canonical Bytes  
 **Status:** FSF-CJSON-1.0 Canonical Interchange Profile Defined  
-**Canonical Adoption:** Not yet performed
+**Governing Specification:** FSF-SPEC-1.0 — canonically adopted Mandatory Core; vector design and executable proof standing remain separate.
 
 This directory contains **Reference Vectors Section 10 — Serialization Vectors** for the BitPangea **Foundational Survey Fabric**.
 
@@ -479,7 +479,7 @@ FUTURE ALTERNATE ENCODINGS — OPEN
 NON-RATIONAL DERIVED-SCALAR SERIALIZATION — OPEN
 FUTURE GEOMETRY-FAMILY SERIALIZATION — OPEN
 FINAL CORPUS PACKAGING — OPEN
-CANONICAL ADOPTION — NOT YET PERFORMED
+GOVERNING SPECIFICATION — FSF-SPEC-1.0 ADOPTED MANDATORY CORE
 ```
 
 ---

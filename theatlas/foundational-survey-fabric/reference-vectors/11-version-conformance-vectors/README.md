@@ -6,7 +6,7 @@
 **Section:** 11 — Version / Conformance Vectors  
 **Scope:** Compatible Evolution, Mandatory Core, Profile Scope, Evidence, Declaration, Independent Reproduction  
 **Status:** Compatibility and Proof Profile Defined  
-**Canonical Adoption:** Not yet performed
+**Governing Specification:** FSF-SPEC-1.0 — canonically adopted Mandatory Core; vector design and executable proof standing remain separate.
 
 This directory contains **Reference Vectors Section 11 — Version / Conformance Vectors** for the BitPangea **Foundational Survey Fabric**.
 
@@ -478,7 +478,7 @@ CROSS-EVALUATOR AGREEMENT — TESTABLE
 FINAL INSTITUTIONAL VERSION SUCCESSION — OPEN
 UNRESOLVED-MATHEMATICS CASES — NOT FINAL
 FINAL CORPUS PACKAGING — OPEN
-CANONICAL ADOPTION — NOT YET PERFORMED
+GOVERNING SPECIFICATION — FSF-SPEC-1.0 ADOPTED MANDATORY CORE
 ```
 
 ---

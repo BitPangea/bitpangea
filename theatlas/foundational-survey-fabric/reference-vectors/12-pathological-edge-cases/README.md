@@ -6,7 +6,7 @@
 **Section:** 12 — Pathological Edge Cases  
 **Scope:** Adversarial Exactness, Stress Testing, Hidden-State Detection, Ambiguity Exposure  
 **Status:** Adversarial Candidate Proof Profile Defined  
-**Canonical Adoption:** Not yet performed
+**Governing Specification:** FSF-SPEC-1.0 — canonically adopted Mandatory Core; vector design and executable proof standing remain separate.
 
 This directory contains **Reference Vectors Section 12 — Pathological Edge Cases** for the BitPangea **Foundational Survey Fabric**.
 
@@ -546,7 +546,7 @@ NON-RATIONAL DERIVED-SCALAR STRESS — OPEN
 GENERAL BOOLEAN RESULT-GEOMETRY STRESS — OPEN
 FINAL COMPLEXITY CEILINGS — OPEN
 FINAL CORPUS PACKAGING — OPEN
-CANONICAL ADOPTION — NOT YET PERFORMED
+GOVERNING SPECIFICATION — FSF-SPEC-1.0 ADOPTED MANDATORY CORE
 ```
 
 ---

@@ -6,7 +6,7 @@
 **Section:** 02 — Survey Domain Limit Vectors  
 **Scope:** Canonical Origin, Domain Boundary, Interior / Boundary / Outside Classification  
 **Status:** Parameterized Boundary Model Defined  
-**Canonical Adoption:** Not yet performed
+**Governing Specification:** FSF-SPEC-1.0 — canonically adopted Mandatory Core; vector design and executable proof standing remain separate.
 
 This directory contains **Reference Vectors Section 02 — Survey Domain Limit Vectors** for the BitPangea **Foundational Survey Fabric**.
 
@@ -424,7 +424,7 @@ WORLD-SPACE SEPARATION — TESTABLE
 NUMERICAL H — OPEN
 CONCRETE DOMAIN-EDGE FIXTURES — NOT YET FINAL
 FINAL CORPUS PACKAGING — OPEN
-CANONICAL ADOPTION — NOT YET PERFORMED
+GOVERNING SPECIFICATION — FSF-SPEC-1.0 ADOPTED MANDATORY CORE
 ```
 
 ---

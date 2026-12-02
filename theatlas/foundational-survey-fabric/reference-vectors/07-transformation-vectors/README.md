@@ -6,7 +6,7 @@
 **Section:** 07 — Transformation Vectors  
 **Scope:** Translation, Positive Uniform Scale, Identity, Inverse, Composition, Orientation Preservation  
 **Status:** Restricted Exact Transformation Profile Defined  
-**Canonical Adoption:** Not yet performed
+**Governing Specification:** FSF-SPEC-1.0 — canonically adopted Mandatory Core; vector design and executable proof standing remain separate.
 
 This directory contains **Reference Vectors Section 07 — Transformation Vectors** for the BitPangea **Foundational Survey Fabric**.
 
@@ -439,7 +439,7 @@ REFLECTION AS CANONICAL PLACEMENT — OUTSIDE CURRENT PROFILE
 NONUNIFORM SCALE — OUTSIDE CURRENT PROFILE
 SHEAR — OUTSIDE CURRENT PROFILE
 FINAL CORPUS PACKAGING — OPEN
-CANONICAL ADOPTION — NOT YET PERFORMED
+GOVERNING SPECIFICATION — FSF-SPEC-1.0 ADOPTED MANDATORY CORE
 ```
 
 ---

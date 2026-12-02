@@ -6,7 +6,7 @@
 **Section:** 01 — Addressing Vectors  
 **Scope:** Canonical Point Reference, Equality, Normalization, ECEM, and Interchange  
 **Status:** Candidate Exact Fixture Model Defined  
-**Canonical Adoption:** Not yet performed
+**Governing Specification:** FSF-SPEC-1.0 — canonically adopted Mandatory Core; vector design and executable proof standing remain separate.
 
 This directory contains **Reference Vectors Section 01 — Addressing Vectors** for the BitPangea **Foundational Survey Fabric**.
 
@@ -292,7 +292,7 @@ CAPACITY-INDEPENDENT FIXTURES — READY FOR CONSTRUCTION
 NUMERICAL DOMAIN HALF-SPAN H — OPEN
 CONCRETE DOMAIN-EDGE FIXTURES — NOT YET FINAL
 FINAL VECTOR CORPUS PACKAGING — OPEN
-CANONICAL ADOPTION — NOT YET PERFORMED
+GOVERNING SPECIFICATION — FSF-SPEC-1.0 ADOPTED MANDATORY CORE
 ```
 
 ---

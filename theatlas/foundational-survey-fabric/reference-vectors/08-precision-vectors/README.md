@@ -6,7 +6,7 @@
 **Section:** 08 — Precision Vectors  
 **Scope:** CRPC, ECEM, Sub-Pang Exactness, Lossless / Lossy Conversion, Canonical Precision Integrity  
 **Status:** CRPC / ECEM Precision Profile Defined  
-**Canonical Adoption:** Not yet performed
+**Governing Specification:** FSF-SPEC-1.0 — canonically adopted Mandatory Core; vector design and executable proof standing remain separate.
 
 This directory contains **Reference Vectors Section 08 — Precision Vectors** for the BitPangea **Foundational Survey Fabric**.
 
@@ -422,7 +422,7 @@ NON-RATIONAL DERIVED-SCALAR TYPE — OPEN
 IRRATIONAL DISTANCE RESULT MODEL — OPEN
 ARBITRARY ROTATED-COORDINATE RESULT TYPE — OPEN
 FINAL CORPUS PACKAGING — OPEN
-CANONICAL ADOPTION — NOT YET PERFORMED
+GOVERNING SPECIFICATION — FSF-SPEC-1.0 ADOPTED MANDATORY CORE
 ```
 
 ---

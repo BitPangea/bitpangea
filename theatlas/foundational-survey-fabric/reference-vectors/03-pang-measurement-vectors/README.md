@@ -6,7 +6,7 @@
 **Section:** 03 — Pang Measurement Vectors  
 **Scope:** Pang Scale, Exact Coordinate Difference, Exact SCPE Area, Exactness / Approximation Boundary  
 **Status:** Partial Exact Measurement Profile Defined  
-**Canonical Adoption:** Not yet performed
+**Governing Specification:** FSF-SPEC-1.0 — canonically adopted Mandatory Core; vector design and executable proof standing remain separate.
 
 This directory contains **Reference Vectors Section 03 — Pang Measurement Vectors** for the BitPangea **Foundational Survey Fabric**.
 
@@ -422,7 +422,7 @@ GENERAL BOUNDARY LENGTH — OPEN
 NON-RATIONAL DERIVED-SCALAR REPRESENTATION — OPEN
 GENERAL BOOLEAN / COMPOSITE MEASUREMENT — CONDITIONAL
 FINAL CORPUS PACKAGING — OPEN
-CANONICAL ADOPTION — NOT YET PERFORMED
+GOVERNING SPECIFICATION — FSF-SPEC-1.0 ADOPTED MANDATORY CORE
 ```
 
 ---

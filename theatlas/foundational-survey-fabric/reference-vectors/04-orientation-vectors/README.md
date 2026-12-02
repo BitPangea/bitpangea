@@ -6,7 +6,7 @@
 **Section:** 04 — Orientation Vectors  
 **Scope:** Native Directions, Canonical Frame, Handedness, Orientation Predicate, Rotation Boundary  
 **Status:** Canonical Frame Profile Defined  
-**Canonical Adoption:** Not yet performed
+**Governing Specification:** FSF-SPEC-1.0 — canonically adopted Mandatory Core; vector design and executable proof standing remain separate.
 
 This directory contains **Reference Vectors Section 04 — Orientation Vectors** for the BitPangea **Foundational Survey Fabric**.
 
@@ -421,7 +421,7 @@ FINAL ANGULAR UNIT — OPEN
 ARBITRARY EXACT ROTATION — OPEN
 ROTATED-COORDINATE RESULT TYPE — OPEN
 FINAL CORPUS PACKAGING — OPEN
-CANONICAL ADOPTION — NOT YET PERFORMED
+GOVERNING SPECIFICATION — FSF-SPEC-1.0 ADOPTED MANDATORY CORE
 ```
 
 ---

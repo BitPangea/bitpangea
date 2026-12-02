@@ -6,7 +6,7 @@
 **Section:** 09 — Invalid-Input Vectors  
 **Scope:** Deterministic Rejection, Invalid / Unsupported Separation, Negative Conformance  
 **Status:** Deterministic Failure Profile Defined  
-**Canonical Adoption:** Not yet performed
+**Governing Specification:** FSF-SPEC-1.0 — canonically adopted Mandatory Core; vector design and executable proof standing remain separate.
 
 This directory contains **Reference Vectors Section 09 — Invalid-Input Vectors** for the BitPangea **Foundational Survey Fabric**.
 
@@ -460,7 +460,7 @@ FINAL NUMERICAL DOMAIN-EDGE FIXTURES — OPEN UNTIL FMD-04B CLOSES
 FINAL FAILURE IDENTIFIERS — OPEN IF NOT YET ADOPTED
 FINAL COMPLEXITY CEILINGS — OPEN
 FINAL CORPUS PACKAGING — OPEN
-CANONICAL ADOPTION — NOT YET PERFORMED
+GOVERNING SPECIFICATION — FSF-SPEC-1.0 ADOPTED MANDATORY CORE
 ```
 
 ---
