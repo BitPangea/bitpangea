@@ -84,11 +84,11 @@ square
 centered at (0,0)
 ```
 
-The exact numerical value of `H` remains open under **FMD-04B — Numerical Survey Domain Capacity**.
+The adopted numerical value of `H` is 1,000,000 Pang (Adoption Act §6).
 
 The geometry and boundary semantics are resolved separately under **FMD-04A — Survey Domain Geometry / Boundary**.
 
-The earlier ±1,000,000 Pang half-span is a superseded working candidate and is not canonical.
+The adopted Domain limits are ±1,000,000 Pang on both axes, inclusive.
 
 ---
 
@@ -276,10 +276,10 @@ parameterized interior / boundary / outside vectors
     -> testable now
 
 concrete numerical edge coordinates
-    -> blocked until FMD-04B resolves H
+    -> use adopted H = 1,000,000 Pang; executable proof remains separate
 
 canonical just-inside / just-outside numeric fixtures
-    -> blocked until FMD-04B resolves H
+    -> use adopted H = 1,000,000 Pang; executable proof remains separate
 ```
 
 No Reference Vector may select a convenient number for `H` merely to make the corpus easier to write. Reference Vectors demonstrate the governing Specification; they do not close FMD-04B.
@@ -387,7 +387,6 @@ Accordingly, Section 02 can now support exact symbolic and parameterized Referen
 Remaining Section 02 work includes:
 
 ```text
-FMD-04B numerical H
 final concrete edge coordinates
 final near-boundary numerical fixtures
 final vector identifiers
@@ -421,7 +420,7 @@ CORNER SEMANTICS — TESTABLE
 ECEM BOUNDARY STABILITY — TESTABLE
 WORLD-SPACE SEPARATION — TESTABLE
 
-NUMERICAL H — OPEN
+NUMERICAL H — 1,000,000 PANG
 CONCRETE DOMAIN-EDGE FIXTURES — NOT YET FINAL
 FINAL CORPUS PACKAGING — OPEN
 GOVERNING SPECIFICATION — FSF-SPEC-1.0 ADOPTED MANDATORY CORE

@@ -222,13 +222,13 @@ strict interior
 exact outside
 ```
 
-The numerical value of `H` remains open under **FMD-04B — Numerical Survey Domain Capacity**.
+The adopted numerical value of `H` is 1,000,000 Pang (Adoption Act §6).
 
 The closed-square geometry and boundary semantics are resolved under **FMD-04A — Survey Domain Geometry / Boundary**.
 
-The earlier ±1,000,000 Pang half-span is a superseded working candidate and shall not be used as an adversarial fixture value.
+The adopted Domain limits are ±1,000,000 Pang on both axes, inclusive.
 
-Therefore final numerical edge fixtures remain blocked until FMD-04B closes.
+Concrete numerical edge fixtures use the adopted half-span; execution and proof remain separate.
 
 ---
 
@@ -355,7 +355,6 @@ to prove that hard input does not collapse the failure taxonomy.
 Stress should deliberately probe known open areas:
 
 ```text
-FMD-04B numerical Domain capacity H
 arbitrary exact rotation
 non-rational derived-scalar representation
 general Boolean result geometry
@@ -496,7 +495,7 @@ Section 12 can therefore move from abstract stress categories into executable ca
 Remaining Section 12 work includes:
 
 ```text
-final numerical Domain-edge stress after FMD-04B closure
+concrete numerical Domain-edge stress under adopted H
 arbitrary exact rotation stress with canonical output
 non-rational derived-scalar stress with canonical output
 general Boolean result-geometry stress
@@ -540,7 +539,7 @@ TERMINATION STRESS — TESTABLE
 SPECIFICATION AMBIGUITY PROBES — TESTABLE
 HIGHER-LAYER LEAKAGE PROBES — TESTABLE
 
-FINAL NUMERICAL DOMAIN-EDGE STRESS — OPEN UNTIL FMD-04B CLOSES
+FINAL NUMERICAL DOMAIN-EDGE STRESS — ADOPTED LIMITS GOVERN; PROOF SEPARATE
 ARBITRARY EXACT ROTATION STRESS — OPEN
 NON-RATIONAL DERIVED-SCALAR STRESS — OPEN
 GENERAL BOOLEAN RESULT-GEOMETRY STRESS — OPEN

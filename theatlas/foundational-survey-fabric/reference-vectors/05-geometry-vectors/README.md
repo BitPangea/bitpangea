@@ -310,7 +310,7 @@ Canonical supported geometry must remain within:
 D_H = {(x,y) : -H ≤ x ≤ H and -H ≤ y ≤ H}
 ```
 
-The numerical value of `H` remains open.
+The adopted numerical value of `H` is 1,000,000 Pang (Adoption Act §6).
 
 Therefore:
 

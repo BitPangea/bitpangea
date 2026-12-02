@@ -102,7 +102,7 @@ The current candidate Mandatory Core includes at minimum:
 CRPC parsing and normalization
 canonical frame interpretation
 Point validation
-parameterized Survey Domain validation under D_H
+exact Survey Domain validation under adopted H = 1,000,000 Pang
 Segment validation
 SCPE validation
 exact Point equality
@@ -424,12 +424,11 @@ For Survey Domain behavior, **FMD-04A — Survey Domain Geometry / Boundary** is
 D_H = {(x,y) : -H ≤ x ≤ H and -H ≤ y ≤ H}
 ```
 
-**FMD-04B — Numerical Survey Domain Capacity** remains OPEN. The earlier ±1,000,000 Pang half-span is a superseded working candidate and shall not be used as a canonical Mandatory Core limit.
+**FMD-04B — Numerical Survey Domain Capacity** is resolved: H = 1,000,000 Pang (Adoption Act §6).
 
 Current exclusions include:
 
 ```text
-FMD-04B numerical Survey Domain half-span H
 general Boolean / composite output closure
 general union result closure
 general intersection-result closure
@@ -555,7 +554,6 @@ open Specification capability
 The remaining Conformance design work includes:
 
 ```text
-FMD-04B numerical Survey Domain capacity for final concrete edge proof
 final canonical test identifiers
 complete test inventory
 test-to-Specification traceability
@@ -592,8 +590,8 @@ REQUIREMENTS FINDING #84 — DIRECTLY REALIZED
 CANDIDATE MANDATORY CORE — NOW EXPLICIT
 CRPC — REQUIRED
 POINT / SEGMENT / SCPE — REQUIRED
-PARAMETERIZED DOMAIN VALIDATION UNDER D_H — REQUIRED
-FMD-04B NUMERICAL DOMAIN CAPACITY — EXCLUDED UNTIL CLOSED
+ADOPTED NUMERICAL DOMAIN VALIDATION — REQUIRED
+FMD-04B NUMERICAL DOMAIN CAPACITY — RESOLVED
 CORE EXACT PREDICATES — REQUIRED
 NORMALIZATION — REQUIRED
 ECEM — REQUIRED

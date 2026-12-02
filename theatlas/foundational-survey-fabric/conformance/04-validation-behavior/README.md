@@ -193,9 +193,9 @@ D_H = {(x,y) : -H ≤ x ≤ H and -H ≤ y ≤ H}
 
 **FMD-04A — Survey Domain Geometry / Boundary** resolves the closed-square geometry and included boundary.
 
-**FMD-04B — Numerical Survey Domain Capacity** remains OPEN.
+**FMD-04B — Numerical Survey Domain Capacity** is resolved: H = 1,000,000 Pang (Adoption Act §6).
 
-The earlier ±1,000,000 Pang half-span is a superseded working candidate and is not a canonical Conformance limit.
+The adopted Domain limits are ±1,000,000 Pang on both axes, inclusive.
 
 ---
 
@@ -398,7 +398,6 @@ A capability that remains mathematically open in the Specification does not beco
 Examples include:
 
 ```text
-FMD-04B numerical Domain capacity for concrete edge limits
 general Boolean / composite output closure
 general union / intersection / difference result forms
 arbitrary exact rotation
@@ -552,7 +551,6 @@ open mathematics
 The remaining Conformance design work includes:
 
 ```text
-FMD-04B numerical Domain capacity for final concrete edge judgments
 final machine-readable validation codes
 complete canonical error taxonomy
 parser error identifiers
@@ -585,7 +583,7 @@ INVALID — DEFINED
 CRPC VALIDATION — EXECUTABLE
 POINT / SEGMENT / SCPE VALIDATION — EXECUTABLE
 DOMAIN VALIDATION — EXECUTABLE PARAMETRICALLY UNDER D_H
-FMD-04B NUMERICAL DOMAIN CAPACITY — OPEN
+FMD-04B NUMERICAL DOMAIN CAPACITY — RESOLVED
 NORMALIZATION ELIGIBILITY — EXECUTABLE
 ECEM SEMANTICS — VALIDATABLE
 FSF-CJSON-1.0 VALIDATION — EXECUTABLE
