@@ -436,11 +436,11 @@ Section 11 can therefore move from conceptual categories into executable candida
 Remaining Section 11 work includes:
 
 ```text
-final institutional version-adoption / succession rules
+transition-specific governance under adopted version-adoption / succession rules
 incompatible-transition / migration governance if ever required
 final frozen Conformance profile identifiers where not yet adopted
 final frozen disposition / failure identifiers where not yet adopted
-cases dependent on unresolved numerical H
+final numerical Domain fixture records using adopted H
 cases dependent on unresolved non-rational derived-scalar mathematics
 final vector identifiers
 final corpus packaging
@@ -475,7 +475,7 @@ INDEPENDENT REPRODUCTION — TESTABLE
 MATHEMATICAL / REPRESENTATION / FORMAT / SPECIFICATION IDENTITY SEPARATION — TESTABLE
 CROSS-EVALUATOR AGREEMENT — TESTABLE
 
-FINAL INSTITUTIONAL VERSION SUCCESSION — OPEN
+INSTITUTIONAL VERSION SUCCESSION — ADOPTED; TRANSITION-SPECIFIC RULES RESERVED
 UNRESOLVED-MATHEMATICS CASES — NOT FINAL
 FINAL CORPUS PACKAGING — OPEN
 GOVERNING SPECIFICATION — FSF-SPEC-1.0 ADOPTED MANDATORY CORE

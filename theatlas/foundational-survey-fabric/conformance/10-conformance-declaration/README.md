@@ -148,7 +148,7 @@ The adopted top-level Specification identifier is FSF-SPEC-1.0 (Canonical Adopti
 
 ## Mandatory Core Scope
 
-A report claiming current candidate Mandatory Core compatibility should identify proof for the applicable solved capabilities:
+A report claiming current adopted Mandatory Core compatibility should identify proof for the applicable solved capabilities:
 
 ```text
 CRPC

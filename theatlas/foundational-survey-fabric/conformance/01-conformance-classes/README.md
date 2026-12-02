@@ -62,7 +62,7 @@ ECEM
 deterministic canonical output
 ```
 
-Therefore Conformance may now define and test a **candidate mandatory core scope** for those capabilities.
+Therefore Conformance may now define and test a **adopted Mandatory Core scope** for those capabilities.
 
 This does **not** mean the complete FSF conformance taxonomy is finished.
 
@@ -86,11 +86,11 @@ They do not create alternate canonical spatial truth.
 
 ---
 
-## 01.2 — Candidate Mandatory Core
+## 01.2 — Adopted Mandatory Core
 
 ### A Common Exact Core Is Required
 
-The current candidate mandatory core includes at minimum:
+The current adopted Mandatory Core includes at minimum:
 
 ```text
 CRPC parsing and normalization
@@ -422,7 +422,7 @@ When maintaining this directory:
 3. preserve the canonical path;
 4. preserve **One mandatory truth. Optional capability above it.**;
 5. preserve the distinction between capability classes and canonical truth;
-6. preserve the candidate mandatory core as subordinate to the governing Specification;
+6. preserve the adopted Mandatory Core as subordinate to the governing Specification;
 7. do not promote open mathematics into conformance classes;
 8. preserve deterministic validation and exactness;
 9. preserve valid / valid-noncanonical / invalid distinction;
@@ -445,7 +445,7 @@ FOUNDATIONAL SURVEY FABRIC — CONFORMANCE
 
 SECTION 01 — CONFORMANCE CLASSES
 
-CANDIDATE MANDATORY CORE SCOPE — DEFINED ENOUGH TO TEST
+ADOPTED MANDATORY CORE SCOPE — DEFINED ENOUGH TO TEST
 OPTIONAL FUTURE CLASS TAXONOMY — OPEN
 OPEN SPECIFICATION MATHEMATICS — OUTSIDE CANONICAL CONFORMANCE
 REFERENCE VECTOR PROOF — REQUIRED FOR APPLICABLE CAPABILITIES
