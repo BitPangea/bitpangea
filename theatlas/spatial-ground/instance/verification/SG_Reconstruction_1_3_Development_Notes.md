@@ -1,0 +1,5 @@
+# Reconstruction 1.3 development increment (DRAFT)
+
+Baseline: b527dc9ee874eae1805464d9be331a20a9632763; Chronicle-only successor 1fdaea642994c7ac08118f29f669506f1a12941a. All prior candidates and adopted files retained.
+
+R13-01–07: source changes add duplicate-aware JavaScript parsing with decoded key comparison, strict UTF-8/BOM and Python nonstandard constant rejection; missing/aliased artifacts reject; Linux only, absolute normalized directory; invalid geometry checks distinguished from failed membership assertions; no success output until checks finish. Exact frozen byte pins and adopted digest bases remain. This is a frozen-instance verifier, not a general JSON/canonical geometry library. Parser depth/resource behavior and full failure parity remain to be tested. Trusted, quiescent local filesystem and all ancestors are an explicit external precondition, not enforced against concurrent replacement; independent acceptance required. No claim of hostile filesystem containment. Syntax, positive, adversarial, parser unit tests and independent review NOT TESTED. Production pins and mathematical algorithms retained. No normative change. Formal GSI adoption HOLD.
