@@ -1,0 +1,985 @@
+{
+  "baseline_commit": "6787dd65576d4e31faf71cc24ab6233958baa0d9",
+  "environment": {
+    "python": "3.13.5",
+    "node": "v22.16.0",
+    "platform": "linux",
+    "kernel": "6.18.64"
+  },
+  "identities": {
+    "sg_production_reconstruction_impl_a_v1_3_draft.py": {
+      "bytes": 8098,
+      "git_blob": "9e2650c57e062803d221dcb0cdcb3e72be2f20db",
+      "sha256": "1afb99add274f674c6d526b8f0ac64ed121792541becb84e2df276ed7f6de04f"
+    },
+    "sg_production_reconstruction_impl_b_v1_3_draft.mjs": {
+      "bytes": 9105,
+      "git_blob": "8cf75754a5977033144e25365af59a7504789d67",
+      "sha256": "299730cac8cd937c178b6b3dea5090008f5844a03ce177827869d54b51736981"
+    },
+    "SG_World_Space_Instance_0001_Adoption_Manifest.json": {
+      "bytes": 1385,
+      "git_blob": "590fc537a32b7d336e7ad59b7257815e6e42acfa",
+      "sha256": "2fbdaf154e2bda53ade37cc8fafff06062801c11108c05f0e47c0b076b3326bb"
+    },
+    "SG_World_Production_SCPE_01.fsf-cjson.json": {
+      "bytes": 10011,
+      "git_blob": "262e1741a3b9190a7e6424cc3c97e6d963da6ad1",
+      "sha256": "3b56509dd1800b049420010b2d371636166c2caddc02e5cb4f72be44d42d1674"
+    },
+    "SG_World_Ground_Definition_01.sg-cjson.json": {
+      "bytes": 276,
+      "git_blob": "e772c65a648a765178617d77e4fdfadb7ae02bfa",
+      "sha256": "1b11e99d8665d262758b6f3b7f250a552c32c70222a89ba3e089b8c68a7ddafc"
+    },
+    "FSF_World_SCPE_Production_Reference_0001.json": {
+      "bytes": 583,
+      "git_blob": "0603abfda3413f4302441712bfd14ba40ea96782",
+      "sha256": "8d4c8cf83d7e0f77da663628a54798e4a1ffb3124786673ece7014a10f45e88b"
+    },
+    "SG_World_Production_Conformance_Reconstruction_Proof_01.json": {
+      "bytes": 1432,
+      "git_blob": "c057dc98d5e3a7bbee13516424e96087d8125e81",
+      "sha256": "aae1afc5697f83a712681c83badde414815a518220971c7d75bf50a5f876eab2"
+    },
+    "SG_World_Production_SCPE_01.integrity.json": {
+      "bytes": 422,
+      "git_blob": "757be16b58704813e554662a9cf403e5e433068b",
+      "sha256": "39bfe6eb314832667c04da41c4b3f18f392cde3108e0f1031862cc0ada509300"
+    }
+  },
+  "syntax": [
+    {
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "positive": [
+    {
+      "exit": 0,
+      "stdout": "{\"fsf_sha256\":\"013248a563f979c56bc34c7951cd542eb990e88c486d0bbbe8b2e9500ea54c54\",\"implementation\":\"SG-PROD-RECON-PY-1.3-DRAFT\",\"integrity\":{\"FSF_World_SCPE_Production_Reference_0001.json\":{\"basis\":\"raw_file\",\"raw\":\"8d4c8cf83d7e0f77da663628a54798e4a1ffb3124786673ece7014a10f45e88b\",\"verified\":\"8d4c8cf83d7e0f77da663628a54798e4a1ffb3124786673ece7014a10f45e88b\"},\"SG_World_Ground_Definition_01.sg-cjson.json\":{\"basis\":\"canonical_payload\",\"raw\":\"1b11e99d8665d262758b6f3b7f250a552c32c70222a89ba3e089b8c68a7ddafc\",\"verified\":\"40fd371aa7239495f7c939f4c2b6ae9e50cdbaaa2282fe1b237bfa7bf7df2aca\"},\"SG_World_Production_Conformance_Reconstruction_Proof_01.json\":{\"basis\":\"raw_file\",\"raw\":\"aae1afc5697f83a712681c83badde414815a518220971c7d75bf50a5f876eab2\",\"verified\":\"aae1afc5697f83a712681c83badde414815a518220971c7d75bf50a5f876eab2\"},\"SG_World_Production_SCPE_01.fsf-cjson.json\":{\"basis\":\"canonical_payload\",\"raw\":\"3b56509dd1800b049420010b2d371636166c2caddc02e5cb4f72be44d42d1674\",\"verified\":\"013248a563f979c56bc34c7951cd542eb990e88c486d0bbbe8b2e9500ea54c54\"}},\"result\":\"PASS\",\"sg_sha256\":\"40fd371aa7239495f7c939f4c2b6ae9e50cdbaaa2282fe1b237bfa7bf7df2aca\",\"tests\":{\"canonical_start_vertex\":\"WORLD\",\"east_valid_nonworld\":\"NON_WORLD\",\"first_edge_midpoint\":\"WORLD\",\"invalid_survey\":\"INVALID_INPUT\",\"north_valid_nonworld\":\"NON_WORLD\",\"origin\":\"WORLD\",\"valid_survey_outer_nonworld\":\"NON_WORLD\"},\"vertex_count\":128}\n",
+      "stderr": ""
+    },
+    {
+      "exit": 0,
+      "stdout": "{\"implementation\":\"SG-PROD-RECON-JS-1.3-DRAFT\",\"result\":\"PASS\",\"tests\":{\"origin\":\"WORLD\",\"canonical_start_vertex\":\"WORLD\",\"first_edge_midpoint\":\"WORLD\",\"east_valid_nonworld\":\"NON_WORLD\",\"north_valid_nonworld\":\"NON_WORLD\",\"valid_survey_outer_nonworld\":\"NON_WORLD\",\"invalid_survey\":\"INVALID_INPUT\"},\"vertex_count\":128,\"fsf_sha256\":\"013248a563f979c56bc34c7951cd542eb990e88c486d0bbbe8b2e9500ea54c54\",\"sg_sha256\":\"40fd371aa7239495f7c939f4c2b6ae9e50cdbaaa2282fe1b237bfa7bf7df2aca\",\"integrity\":{\"SG_World_Production_SCPE_01.fsf-cjson.json\":{\"raw\":\"3b56509dd1800b049420010b2d371636166c2caddc02e5cb4f72be44d42d1674\",\"verified\":\"013248a563f979c56bc34c7951cd542eb990e88c486d0bbbe8b2e9500ea54c54\",\"basis\":\"canonical_payload\"},\"SG_World_Ground_Definition_01.sg-cjson.json\":{\"raw\":\"1b11e99d8665d262758b6f3b7f250a552c32c70222a89ba3e089b8c68a7ddafc\",\"verified\":\"40fd371aa7239495f7c939f4c2b6ae9e50cdbaaa2282fe1b237bfa7bf7df2aca\",\"basis\":\"canonical_payload\"},\"FSF_World_SCPE_Production_Reference_0001.json\":{\"raw\":\"8d4c8cf83d7e0f77da663628a54798e4a1ffb3124786673ece7014a10f45e88b\",\"verified\":\"8d4c8cf83d7e0f77da663628a54798e4a1ffb3124786673ece7014a10f45e88b\",\"basis\":\"raw_file\"},\"SG_World_Production_Conformance_Reconstruction_Proof_01.json\":{\"raw\":\"aae1afc5697f83a712681c83badde414815a518220971c7d75bf50a5f876eab2\",\"verified\":\"aae1afc5697f83a712681c83badde414815a518220971c7d75bf50a5f876eab2\",\"basis\":\"raw_file\"}}}\n",
+      "stderr": ""
+    }
+  ],
+  "positive_optimized": {
+    "exit": 0,
+    "stdout": "{\"fsf_sha256\":\"013248a563f979c56bc34c7951cd542eb990e88c486d0bbbe8b2e9500ea54c54\",\"implementation\":\"SG-PROD-RECON-PY-1.3-DRAFT\",\"integrity\":{\"FSF_World_SCPE_Production_Reference_0001.json\":{\"basis\":\"raw_file\",\"raw\":\"8d4c8cf83d7e0f77da663628a54798e4a1ffb3124786673ece7014a10f45e88b\",\"verified\":\"8d4c8cf83d7e0f77da663628a54798e4a1ffb3124786673ece7014a10f45e88b\"},\"SG_World_Ground_Definition_01.sg-cjson.json\":{\"basis\":\"canonical_payload\",\"raw\":\"1b11e99d8665d262758b6f3b7f250a552c32c70222a89ba3e089b8c68a7ddafc\",\"verified\":\"40fd371aa7239495f7c939f4c2b6ae9e50cdbaaa2282fe1b237bfa7bf7df2aca\"},\"SG_World_Production_Conformance_Reconstruction_Proof_01.json\":{\"basis\":\"raw_file\",\"raw\":\"aae1afc5697f83a712681c83badde414815a518220971c7d75bf50a5f876eab2\",\"verified\":\"aae1afc5697f83a712681c83badde414815a518220971c7d75bf50a5f876eab2\"},\"SG_World_Production_SCPE_01.fsf-cjson.json\":{\"basis\":\"canonical_payload\",\"raw\":\"3b56509dd1800b049420010b2d371636166c2caddc02e5cb4f72be44d42d1674\",\"verified\":\"013248a563f979c56bc34c7951cd542eb990e88c486d0bbbe8b2e9500ea54c54\"}},\"result\":\"PASS\",\"sg_sha256\":\"40fd371aa7239495f7c939f4c2b6ae9e50cdbaaa2282fe1b237bfa7bf7df2aca\",\"tests\":{\"canonical_start_vertex\":\"WORLD\",\"east_valid_nonworld\":\"NON_WORLD\",\"first_edge_midpoint\":\"WORLD\",\"invalid_survey\":\"INVALID_INPUT\",\"north_valid_nonworld\":\"NON_WORLD\",\"origin\":\"WORLD\",\"valid_survey_outer_nonworld\":\"NON_WORLD\"},\"vertex_count\":128}\n",
+    "stderr": ""
+  },
+  "negative_optimized": {
+    "exit": 2,
+    "stdout": "",
+    "stderr": "{\"result\": \"FAIL\", \"category\": \"VERIFICATION_REJECTED\"}\n"
+  },
+  "negative": [
+    {
+      "id": "coordinate_same_length",
+      "expected_exit": 2,
+      "runs": [
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\": \"FAIL\", \"category\": \"VERIFICATION_REJECTED\"}\n"
+        },
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\":\"FAIL\",\"category\":\"VERIFICATION_REJECTED\"}\n"
+        }
+      ],
+      "fail_closed": true,
+      "category_parity": true,
+      "expected_category": true
+    },
+    {
+      "id": "ground_leaf_same_length",
+      "expected_exit": 2,
+      "runs": [
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\": \"FAIL\", \"category\": \"VERIFICATION_REJECTED\"}\n"
+        },
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\":\"FAIL\",\"category\":\"VERIFICATION_REJECTED\"}\n"
+        }
+      ],
+      "fail_closed": true,
+      "category_parity": true,
+      "expected_category": true
+    },
+    {
+      "id": "missing_lf_1",
+      "expected_exit": 2,
+      "runs": [
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\": \"FAIL\", \"category\": \"VERIFICATION_REJECTED\"}\n"
+        },
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\":\"FAIL\",\"category\":\"VERIFICATION_REJECTED\"}\n"
+        }
+      ],
+      "fail_closed": true,
+      "category_parity": true,
+      "expected_category": true
+    },
+    {
+      "id": "extra_lf_1",
+      "expected_exit": 2,
+      "runs": [
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\": \"FAIL\", \"category\": \"VERIFICATION_REJECTED\"}\n"
+        },
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\":\"FAIL\",\"category\":\"VERIFICATION_REJECTED\"}\n"
+        }
+      ],
+      "fail_closed": true,
+      "category_parity": true,
+      "expected_category": true
+    },
+    {
+      "id": "crlf_1",
+      "expected_exit": 2,
+      "runs": [
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\": \"FAIL\", \"category\": \"VERIFICATION_REJECTED\"}\n"
+        },
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\":\"FAIL\",\"category\":\"VERIFICATION_REJECTED\"}\n"
+        }
+      ],
+      "fail_closed": true,
+      "category_parity": true,
+      "expected_category": true
+    },
+    {
+      "id": "bom_1",
+      "expected_exit": 2,
+      "runs": [
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\": \"FAIL\", \"category\": \"VERIFICATION_REJECTED\"}\n"
+        },
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\":\"FAIL\",\"category\":\"VERIFICATION_REJECTED\"}\n"
+        }
+      ],
+      "fail_closed": true,
+      "category_parity": true,
+      "expected_category": true
+    },
+    {
+      "id": "extra_whitespace_1",
+      "expected_exit": 2,
+      "runs": [
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\": \"FAIL\", \"category\": \"VERIFICATION_REJECTED\"}\n"
+        },
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\":\"FAIL\",\"category\":\"VERIFICATION_REJECTED\"}\n"
+        }
+      ],
+      "fail_closed": true,
+      "category_parity": true,
+      "expected_category": true
+    },
+    {
+      "id": "missing_lf_2",
+      "expected_exit": 2,
+      "runs": [
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\": \"FAIL\", \"category\": \"VERIFICATION_REJECTED\"}\n"
+        },
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\":\"FAIL\",\"category\":\"VERIFICATION_REJECTED\"}\n"
+        }
+      ],
+      "fail_closed": true,
+      "category_parity": true,
+      "expected_category": true
+    },
+    {
+      "id": "extra_lf_2",
+      "expected_exit": 2,
+      "runs": [
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\": \"FAIL\", \"category\": \"VERIFICATION_REJECTED\"}\n"
+        },
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\":\"FAIL\",\"category\":\"VERIFICATION_REJECTED\"}\n"
+        }
+      ],
+      "fail_closed": true,
+      "category_parity": true,
+      "expected_category": true
+    },
+    {
+      "id": "crlf_2",
+      "expected_exit": 2,
+      "runs": [
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\": \"FAIL\", \"category\": \"VERIFICATION_REJECTED\"}\n"
+        },
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\":\"FAIL\",\"category\":\"VERIFICATION_REJECTED\"}\n"
+        }
+      ],
+      "fail_closed": true,
+      "category_parity": true,
+      "expected_category": true
+    },
+    {
+      "id": "bom_2",
+      "expected_exit": 2,
+      "runs": [
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\": \"FAIL\", \"category\": \"VERIFICATION_REJECTED\"}\n"
+        },
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\":\"FAIL\",\"category\":\"VERIFICATION_REJECTED\"}\n"
+        }
+      ],
+      "fail_closed": true,
+      "category_parity": true,
+      "expected_category": true
+    },
+    {
+      "id": "extra_whitespace_2",
+      "expected_exit": 2,
+      "runs": [
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\": \"FAIL\", \"category\": \"VERIFICATION_REJECTED\"}\n"
+        },
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\":\"FAIL\",\"category\":\"VERIFICATION_REJECTED\"}\n"
+        }
+      ],
+      "fail_closed": true,
+      "category_parity": true,
+      "expected_category": true
+    },
+    {
+      "id": "duplicate_key",
+      "expected_exit": 2,
+      "runs": [
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\": \"FAIL\", \"category\": \"VERIFICATION_REJECTED\"}\n"
+        },
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\":\"FAIL\",\"category\":\"VERIFICATION_REJECTED\"}\n"
+        }
+      ],
+      "fail_closed": true,
+      "category_parity": true,
+      "expected_category": true
+    },
+    {
+      "id": "reordered_keys",
+      "expected_exit": 2,
+      "runs": [
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\": \"FAIL\", \"category\": \"VERIFICATION_REJECTED\"}\n"
+        },
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\":\"FAIL\",\"category\":\"VERIFICATION_REJECTED\"}\n"
+        }
+      ],
+      "fail_closed": true,
+      "category_parity": true,
+      "expected_category": true
+    },
+    {
+      "id": "alter_record_0",
+      "expected_exit": 2,
+      "runs": [
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\": \"FAIL\", \"category\": \"VERIFICATION_REJECTED\"}\n"
+        },
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\":\"FAIL\",\"category\":\"VERIFICATION_REJECTED\"}\n"
+        }
+      ],
+      "fail_closed": true,
+      "category_parity": true,
+      "expected_category": true
+    },
+    {
+      "id": "alter_record_3",
+      "expected_exit": 2,
+      "runs": [
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\": \"FAIL\", \"category\": \"VERIFICATION_REJECTED\"}\n"
+        },
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\":\"FAIL\",\"category\":\"VERIFICATION_REJECTED\"}\n"
+        }
+      ],
+      "fail_closed": true,
+      "category_parity": true,
+      "expected_category": true
+    },
+    {
+      "id": "alter_record_4",
+      "expected_exit": 2,
+      "runs": [
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\": \"FAIL\", \"category\": \"VERIFICATION_REJECTED\"}\n"
+        },
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\":\"FAIL\",\"category\":\"VERIFICATION_REJECTED\"}\n"
+        }
+      ],
+      "fail_closed": true,
+      "category_parity": true,
+      "expected_category": true
+    },
+    {
+      "id": "alter_record_5",
+      "expected_exit": 2,
+      "runs": [
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\": \"FAIL\", \"category\": \"VERIFICATION_REJECTED\"}\n"
+        },
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\":\"FAIL\",\"category\":\"VERIFICATION_REJECTED\"}\n"
+        }
+      ],
+      "fail_closed": true,
+      "category_parity": true,
+      "expected_category": true
+    },
+    {
+      "id": "invalid_utf8",
+      "expected_exit": 2,
+      "runs": [
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\": \"FAIL\", \"category\": \"VERIFICATION_REJECTED\"}\n"
+        },
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\":\"FAIL\",\"category\":\"VERIFICATION_REJECTED\"}\n"
+        }
+      ],
+      "fail_closed": true,
+      "category_parity": true,
+      "expected_category": true
+    },
+    {
+      "id": "malformed_json",
+      "expected_exit": 2,
+      "runs": [
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\": \"FAIL\", \"category\": \"VERIFICATION_REJECTED\"}\n"
+        },
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\":\"FAIL\",\"category\":\"VERIFICATION_REJECTED\"}\n"
+        }
+      ],
+      "fail_closed": true,
+      "category_parity": true,
+      "expected_category": true
+    },
+    {
+      "id": "oversized",
+      "expected_exit": 2,
+      "runs": [
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\": \"FAIL\", \"category\": \"VERIFICATION_REJECTED\"}\n"
+        },
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\":\"FAIL\",\"category\":\"VERIFICATION_REJECTED\"}\n"
+        }
+      ],
+      "fail_closed": true,
+      "category_parity": true,
+      "expected_category": true
+    },
+    {
+      "id": "missing_0",
+      "expected_exit": 2,
+      "runs": [
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\": \"FAIL\", \"category\": \"VERIFICATION_REJECTED\"}\n"
+        },
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\":\"FAIL\",\"category\":\"VERIFICATION_REJECTED\"}\n"
+        }
+      ],
+      "fail_closed": true,
+      "category_parity": true,
+      "expected_category": true
+    },
+    {
+      "id": "missing_1",
+      "expected_exit": 2,
+      "runs": [
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\": \"FAIL\", \"category\": \"VERIFICATION_REJECTED\"}\n"
+        },
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\":\"FAIL\",\"category\":\"VERIFICATION_REJECTED\"}\n"
+        }
+      ],
+      "fail_closed": true,
+      "category_parity": true,
+      "expected_category": true
+    },
+    {
+      "id": "missing_2",
+      "expected_exit": 2,
+      "runs": [
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\": \"FAIL\", \"category\": \"VERIFICATION_REJECTED\"}\n"
+        },
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\":\"FAIL\",\"category\":\"VERIFICATION_REJECTED\"}\n"
+        }
+      ],
+      "fail_closed": true,
+      "category_parity": true,
+      "expected_category": true
+    },
+    {
+      "id": "missing_3",
+      "expected_exit": 2,
+      "runs": [
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\": \"FAIL\", \"category\": \"VERIFICATION_REJECTED\"}\n"
+        },
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\":\"FAIL\",\"category\":\"VERIFICATION_REJECTED\"}\n"
+        }
+      ],
+      "fail_closed": true,
+      "category_parity": true,
+      "expected_category": true
+    },
+    {
+      "id": "missing_4",
+      "expected_exit": 2,
+      "runs": [
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\": \"FAIL\", \"category\": \"VERIFICATION_REJECTED\"}\n"
+        },
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\":\"FAIL\",\"category\":\"VERIFICATION_REJECTED\"}\n"
+        }
+      ],
+      "fail_closed": true,
+      "category_parity": true,
+      "expected_category": true
+    },
+    {
+      "id": "missing_5",
+      "expected_exit": 2,
+      "runs": [
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\": \"FAIL\", \"category\": \"VERIFICATION_REJECTED\"}\n"
+        },
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\":\"FAIL\",\"category\":\"VERIFICATION_REJECTED\"}\n"
+        }
+      ],
+      "fail_closed": true,
+      "category_parity": true,
+      "expected_category": true
+    },
+    {
+      "id": "symlink_file",
+      "expected_exit": 2,
+      "runs": [
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\": \"FAIL\", \"category\": \"VERIFICATION_REJECTED\"}\n"
+        },
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\":\"FAIL\",\"category\":\"VERIFICATION_REJECTED\"}\n"
+        }
+      ],
+      "fail_closed": true,
+      "category_parity": true,
+      "expected_category": true
+    },
+    {
+      "id": "dangling_symlink",
+      "expected_exit": 2,
+      "runs": [
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\": \"FAIL\", \"category\": \"VERIFICATION_REJECTED\"}\n"
+        },
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\":\"FAIL\",\"category\":\"VERIFICATION_REJECTED\"}\n"
+        }
+      ],
+      "fail_closed": true,
+      "category_parity": true,
+      "expected_category": true
+    },
+    {
+      "id": "directory_file",
+      "expected_exit": 2,
+      "runs": [
+        {
+          "exit": 4,
+          "stdout": "",
+          "stderr": "{\"result\": \"FAIL\", \"category\": \"OPERATIONAL_FAILURE\"}\n"
+        },
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\":\"FAIL\",\"category\":\"VERIFICATION_REJECTED\"}\n"
+        }
+      ],
+      "fail_closed": true,
+      "category_parity": false,
+      "expected_category": false
+    },
+    {
+      "id": "fifo_file",
+      "expected_exit": 2,
+      "runs": [
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\": \"FAIL\", \"category\": \"VERIFICATION_REJECTED\"}\n"
+        },
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\":\"FAIL\",\"category\":\"VERIFICATION_REJECTED\"}\n"
+        }
+      ],
+      "fail_closed": true,
+      "category_parity": true,
+      "expected_category": true
+    },
+    {
+      "id": "symlink_base",
+      "expected_exit": 2,
+      "runs": [
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\": \"FAIL\", \"category\": \"VERIFICATION_REJECTED\"}\n"
+        },
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\":\"FAIL\",\"category\":\"VERIFICATION_REJECTED\"}\n"
+        }
+      ],
+      "fail_closed": true,
+      "category_parity": true,
+      "expected_category": true
+    },
+    {
+      "id": "missing_base",
+      "expected_exit": 2,
+      "runs": [
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\": \"FAIL\", \"category\": \"VERIFICATION_REJECTED\"}\n"
+        },
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\":\"FAIL\",\"category\":\"VERIFICATION_REJECTED\"}\n"
+        }
+      ],
+      "fail_closed": true,
+      "category_parity": true,
+      "expected_category": true
+    },
+    {
+      "id": "relative_base",
+      "expected_exit": 2,
+      "runs": [
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\": \"FAIL\", \"category\": \"VERIFICATION_REJECTED\"}\n"
+        },
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\":\"FAIL\",\"category\":\"VERIFICATION_REJECTED\"}\n"
+        }
+      ],
+      "fail_closed": true,
+      "category_parity": true,
+      "expected_category": true
+    },
+    {
+      "id": "dotdot_base",
+      "expected_exit": 2,
+      "runs": [
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\": \"FAIL\", \"category\": \"VERIFICATION_REJECTED\"}\n"
+        },
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\":\"FAIL\",\"category\":\"VERIFICATION_REJECTED\"}\n"
+        }
+      ],
+      "fail_closed": true,
+      "category_parity": true,
+      "expected_category": true
+    },
+    {
+      "id": "trailing_slash",
+      "expected_exit": 2,
+      "runs": [
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\": \"FAIL\", \"category\": \"VERIFICATION_REJECTED\"}\n"
+        },
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\":\"FAIL\",\"category\":\"VERIFICATION_REJECTED\"}\n"
+        }
+      ],
+      "fail_closed": true,
+      "category_parity": true,
+      "expected_category": true
+    },
+    {
+      "id": "no_argument",
+      "expected_exit": 4,
+      "runs": [
+        {
+          "exit": 4,
+          "stdout": "",
+          "stderr": "{\"result\": \"FAIL\", \"category\": \"OPERATIONAL_FAILURE\"}\n"
+        },
+        {
+          "exit": 4,
+          "stdout": "",
+          "stderr": "{\"result\":\"FAIL\",\"category\":\"OPERATIONAL_FAILURE\"}\n"
+        }
+      ],
+      "fail_closed": true,
+      "category_parity": true,
+      "expected_category": true
+    },
+    {
+      "id": "extra_argument",
+      "expected_exit": 4,
+      "runs": [
+        {
+          "exit": 4,
+          "stdout": "",
+          "stderr": "{\"result\": \"FAIL\", \"category\": \"OPERATIONAL_FAILURE\"}\n"
+        },
+        {
+          "exit": 4,
+          "stdout": "",
+          "stderr": "{\"result\":\"FAIL\",\"category\":\"OPERATIONAL_FAILURE\"}\n"
+        }
+      ],
+      "fail_closed": true,
+      "category_parity": true,
+      "expected_category": true
+    },
+    {
+      "id": "coordinated_substitution",
+      "expected_exit": 2,
+      "runs": [
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\": \"FAIL\", \"category\": \"VERIFICATION_REJECTED\"}\n"
+        },
+        {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "{\"result\":\"FAIL\",\"category\":\"VERIFICATION_REJECTED\"}\n"
+        }
+      ],
+      "fail_closed": true,
+      "category_parity": true,
+      "expected_category": true
+    }
+  ],
+  "parser_units": [
+    {
+      "id": "valid_object",
+      "hex": "7b2261223a312c2262223a5b747275652c6e756c6c2c2278225d7d",
+      "expected_accept": true,
+      "python": "ACCEPT",
+      "node": "ACCEPT"
+    },
+    {
+      "id": "valid_whitespace",
+      "hex": "200a7b2261223a317d09",
+      "expected_accept": true,
+      "python": "ACCEPT",
+      "node": "ACCEPT"
+    },
+    {
+      "id": "valid_distinct_nested_keys",
+      "hex": "7b2261223a312c2262223a7b2261223a327d7d",
+      "expected_accept": true,
+      "python": "ACCEPT",
+      "node": "ACCEPT"
+    },
+    {
+      "id": "valid_utf8",
+      "hex": "7b22c3a9223a22f09f9880227d",
+      "expected_accept": true,
+      "python": "ACCEPT",
+      "node": "ACCEPT"
+    },
+    {
+      "id": "duplicate",
+      "hex": "7b2261223a312c2261223a327d",
+      "expected_accept": false,
+      "python": "InvalidArtifact",
+      "node": "InvalidArtifact"
+    },
+    {
+      "id": "escaped_duplicate",
+      "hex": "7b2261223a312c225c7530303631223a327d",
+      "expected_accept": false,
+      "python": "InvalidArtifact",
+      "node": "InvalidArtifact"
+    },
+    {
+      "id": "nested_duplicate",
+      "hex": "7b2278223a5b7b2261223a312c2261223a327d5d7d",
+      "expected_accept": false,
+      "python": "InvalidArtifact",
+      "node": "InvalidArtifact"
+    },
+    {
+      "id": "unicode_duplicate",
+      "hex": "7b22f09f9880223a312c225c75643833645c7564653030223a327d",
+      "expected_accept": false,
+      "python": "InvalidArtifact",
+      "node": "InvalidArtifact"
+    },
+    {
+      "id": "bom",
+      "hex": "efbbbf7b7d",
+      "expected_accept": false,
+      "python": "InvalidArtifact",
+      "node": "InvalidArtifact"
+    },
+    {
+      "id": "invalid_utf8",
+      "hex": "7b2278223a22ff227d",
+      "expected_accept": false,
+      "python": "UnicodeDecodeError",
+      "node": "InvalidArtifact"
+    },
+    {
+      "id": "nan",
+      "hex": "7b2278223a4e614e7d",
+      "expected_accept": false,
+      "python": "InvalidArtifact",
+      "node": "InvalidArtifact"
+    },
+    {
+      "id": "infinity",
+      "hex": "7b2278223a496e66696e6974797d",
+      "expected_accept": false,
+      "python": "InvalidArtifact",
+      "node": "InvalidArtifact"
+    },
+    {
+      "id": "negative_infinity",
+      "hex": "7b2278223a2d496e66696e6974797d",
+      "expected_accept": false,
+      "python": "InvalidArtifact",
+      "node": "InvalidArtifact"
+    },
+    {
+      "id": "trailing_comma",
+      "hex": "7b2278223a312c7d",
+      "expected_accept": false,
+      "python": "JSONDecodeError",
+      "node": "InvalidArtifact"
+    },
+    {
+      "id": "leading_zero",
+      "hex": "7b2278223a30317d",
+      "expected_accept": false,
+      "python": "JSONDecodeError",
+      "node": "InvalidArtifact"
+    },
+    {
+      "id": "trailing_junk",
+      "hex": "7b7d78",
+      "expected_accept": false,
+      "python": "JSONDecodeError",
+      "node": "InvalidArtifact"
+    },
+    {
+      "id": "bad_escape",
+      "hex": "7b2278223a225c71227d",
+      "expected_accept": false,
+      "python": "JSONDecodeError",
+      "node": "InvalidArtifact"
+    },
+    {
+      "id": "unescaped_control",
+      "hex": "7b2278223a2201227d",
+      "expected_accept": false,
+      "python": "JSONDecodeError",
+      "node": "InvalidArtifact"
+    },
+    {
+      "id": "empty",
+      "hex": "",
+      "expected_accept": false,
+      "python": "JSONDecodeError",
+      "node": "InvalidArtifact"
+    },
+    {
+      "id": "depth_129",
+      "hex": "5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b305d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d",
+      "expected_accept": null,
+      "python": "ACCEPT",
+      "node": "InvalidArtifact"
+    },
+    {
+      "id": "exponent_overflow",
+      "hex": "3165343030",
+      "expected_accept": null,
+      "python": "ACCEPT",
+      "node": "ACCEPT"
+    },
+    {
+      "id": "unpaired_surrogate",
+      "hex": "225c756438303022",
+      "expected_accept": null,
+      "python": "ACCEPT",
+      "node": "ACCEPT"
+    }
+  ],
+  "source_and_artifacts_unchanged": true
+}
