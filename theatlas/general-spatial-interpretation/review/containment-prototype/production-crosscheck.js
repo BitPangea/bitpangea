@@ -1,0 +1,7 @@
+function check(g){
+const V=g.vertices.map(p=>[p.x,p.y].map(q=>{if(10n%BigInt(q.d))throw Error("scale");return BigInt(q.n)*(10n/BigInt(q.d))})),n=V.length;
+function location(x,y,h){let w=0;for(let k=0;k<n;k++){const [a,b]=V[k],[c,d]=V[(k+1)%n],X=x-a*h,Y=y-b*h,det=(c-a)*Y-(d-b)*X;if(!det&&X*(x-c*h)<=0n&&Y*(y-d*h)<=0n)return 0;if(b*h<=y&&d*h>y&&det>0n)w++;if(b*h>y&&d*h<=y&&det<0n)w--;}return w?1:-1}
+const cmp=(a,b)=>a[0]*b[1]<b[0]*a[1]?-1:a[0]*b[1]>b[0]*a[1]?1:0;
+let mid=0;const outside=[];for(let i=0;i<n;i++)for(let j=i+1;j<n;j++){const [a,b]=V[i],[c,d]=V[j],dx=c-a,dy=d-b;const T=[[0n,1n],[1n,1n]];for(let k=0;k<n;k++){const [x,y]=V[k],[u,v]=V[(k+1)%n];const f=dx*(y-b)-dy*(x-a),h=dx*(v-b)-dy*(u-a);if(f===0n&&h===0n){for(const [X,Y] of [[x,y],[u,v]]){let N=dx?X-a:Y-b,D=dx||dy;if(D<0n){N=-N;D=-D}if(N>=0n&&N<=D)T.push([N,D])}}else if((f<=0n&&h>=0n)||(f>=0n&&h<=0n)){let D=f-h,N=dx?(x-a)*D+f*(u-x):(y-b)*D+f*(v-y);D*=dx||dy;if(D<0n){N=-N;D=-D}if(N>=0n&&N<=D)T.push([N,D])}}
+T.sort(cmp);const U=T.filter((t,k)=>!k||cmp(t,T[k-1]));const loc=([N,D])=>location(a*D+dx*N,b*D+dy*N,D);const m=loc([1n,2n])===-1;if(m)mid++;let bad=U.some(t=>loc(t)===-1);for(let k=1;k<U.length&&!bad;k++){const [N,D]=U[k-1],[P,Q]=U[k];bad=loc([N+P,D+Q])===-1}if(bad)outside.push({i,j,midOutside:m})}return {mid,outside}}
+console.log(JSON.stringify(check(JSON.parse(require("fs").readFileSync(process.argv[2],"utf8"))),null,2));

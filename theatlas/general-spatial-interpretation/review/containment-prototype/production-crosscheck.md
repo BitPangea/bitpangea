@@ -1,0 +1,3 @@
+# Production chord cross-check
+
+Source blob 262e1741a3b9190a7e6424cc3c97e6d963da6ad1; prior sweep commit 8e172c2a974938d46fa653e41972d38b531140ac. Second JavaScript implementation uses signed winding, edge endpoint signed-side interpolation, and rational mediants rather than parity and arithmetic midpoints for interval witnesses. Same author, same underlying partition lemma; not independent external conformance. All 8,128 pairs compared: 0 mismatches in containment or recorded midpoint status; 6353 noncontained, 2660 exterior midpoints. Claude's reported 464 remains unreconciled; original reviewer fixture scope not verified. Python implementation and manifest SHA-256 verification not performed in this step. No adoption.
