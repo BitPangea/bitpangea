@@ -130,7 +130,7 @@ The Section 01 corpus covers basic canonical Point vectors, CRPC normalization, 
 
 ## Survey Domain Dependency
 
-The candidate Survey Domain geometry is presently parameterized as:
+The adopted Survey Domain geometry is expressed parametrically as:
 
 ```text
 D_H = {(x,y) : -H ≤ x ≤ H and -H ≤ y ≤ H}
@@ -143,7 +143,7 @@ H > 0
 H is exact CRPC
 ```
 
-The **numerical value of H is still open**.
+The **adopted numerical value of H is 1,000,000 Pang** (Canonical Adoption Act §§6, 9).
 
 Therefore:
 
@@ -154,8 +154,8 @@ capacity-independent Point fixtures
 symbolic / parameterized Domain cases
     -> may be documented now
 
-concrete canonical edge fixtures depending on one numeric H
-    -> not final yet
+concrete canonical edge fixtures using adopted H
+    -> permitted; final fixture records and executable proof remain separate
 ```
 
 Reference Vectors must not select a convenient Domain half-span merely to complete a test corpus.
@@ -248,7 +248,7 @@ That is no longer the current standing for the capacity-independent core. The Sp
 
 Accordingly, Addressing Vectors may now move from category-only planning into exact executable candidate fixtures.
 
-The remaining important blocker is the unresolved numerical Survey Domain half-span `H`.
+The numerical Survey Domain half-span `H` is resolved. Final numerical fixture design and qualification remain separate.
 
 ---
 
@@ -259,7 +259,7 @@ final vector identifiers
 final fixture packaging
 final top-level corpus schema
 final expected-result record format
-final numerical Domain-edge fixtures after H is selected
+final numerical Domain-edge fixtures using adopted H
 any future human-facing alias or alternate address syntax
 final canonical publication/adoption process
 ```
@@ -289,7 +289,7 @@ FSF-CJSON-1.0 POINT INTERCHANGE — TESTABLE
 VERSION-PRESERVED POINT MEANING — TESTABLE
 
 CAPACITY-INDEPENDENT FIXTURES — READY FOR CONSTRUCTION
-NUMERICAL DOMAIN HALF-SPAN H — OPEN
+NUMERICAL DOMAIN HALF-SPAN H — 1,000,000 PANG
 CONCRETE DOMAIN-EDGE FIXTURES — NOT YET FINAL
 FINAL VECTOR CORPUS PACKAGING — OPEN
 GOVERNING SPECIFICATION — FSF-SPEC-1.0 ADOPTED MANDATORY CORE

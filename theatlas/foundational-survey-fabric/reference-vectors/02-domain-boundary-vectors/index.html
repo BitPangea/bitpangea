@@ -97,7 +97,7 @@ blockquote{margin:36px 0;padding:30px 36px;border-left:3px solid #d4a938;backgro
   <strong>Survey Domain Limit Vectors</strong> define exact executable cases for the canonical origin and for the mathematical boundary behavior of the finite Survey Domain.
 </p>
 <p>
-  The candidate Specification now resolves the Domain's geometry and boundary form sufficiently to test it symbolically and parametrically: the Survey Domain is a closed, axis-aligned square centered at the canonical origin, represented as <strong>D<sub>H</sub> = {(x,y) : -H ≤ x ≤ H and -H ≤ y ≤ H}</strong>, where <strong>H</strong> is an exact positive CRPC value.
+  The adopted Specification resolves the Domain's geometry and boundary form for symbolic and concrete tests: the Survey Domain is a closed, axis-aligned square centered at the canonical origin, represented as <strong>D<sub>H</sub> = {(x,y) : -H ≤ x ≤ H and -H ≤ y ≤ H}</strong>, where <strong>H</strong> is an exact positive CRPC value.
 </p>
 <p>
   The adopted closed-square Domain uses H = 1,000,000 Pang. Exact symbolic and concrete numerical boundary fixtures are permitted; executable proof remains separate.
@@ -147,7 +147,7 @@ blockquote{margin:36px 0;padding:30px 36px;border-left:3px solid #d4a938;backgro
     <strong>x = -H</strong>, <strong>x = +H</strong>, <strong>y = -H</strong>, and <strong>y = +H</strong>.
   </p>
   <p>
-    These vectors shall prove that all conforming implementations classify Points against the same exact parameterized Domain, even before a numerical value for <strong>H</strong> is selected.
+    These vectors shall prove that all conforming implementations classify Points against the same exact parameterized Domain, using the adopted numerical value <strong>H = 1,000,000 Pang</strong> for canonical instances.
   </p>
 </section>
 
@@ -158,7 +158,7 @@ blockquote{margin:36px 0;padding:30px 36px;border-left:3px solid #d4a938;backgro
     A Point satisfying <strong>-H &lt; x &lt; H</strong> and <strong>-H &lt; y &lt; H</strong> is strictly interior to the Survey Domain and shall be classified as valid Survey reference.
   </p>
   <p>
-    Capacity-independent fixtures may use symbolic or parameterized coordinates that prove the rule without assuming a final numerical value for <strong>H</strong>.
+    Capacity-independent fixtures may use symbolic or parameterized coordinates that prove the rule independently of numerical capacity; canonical instances use the adopted <strong>H = 1,000,000 Pang</strong>.
   </p>
 </section>
 
@@ -249,13 +249,13 @@ blockquote{margin:36px 0;padding:30px 36px;border-left:3px solid #d4a938;backgro
 </section>
 
 <section class="spec-card">
-  <div class="spec-label">02.11 · Numerical H Dependency</div>
-  <h2>Concrete Edge Fixtures Must Wait for Capacity Selection</h2>
+  <div class="spec-label">02.11 · Adopted Numerical Capacity</div>
+  <h2>Concrete Edge Fixtures Use Adopted Capacity</h2>
   <p>
     The adopted Domain limits are ±1,000,000 Pang on both axes, inclusive.
   </p>
   <p>
-    The unresolved value of <strong>H</strong> prevents final publication of concrete numerical vectors such as “the eastern boundary is x = N Pang” or “this specific coordinate is one exact unit outside the Domain.”
+    Concrete numerical vectors may use the adopted boundary x = 1,000,000 Pang and exact coordinates outside that boundary. Final fixture records and executable proof remain separate work.
   </p>
   <p>
     The adopted closed-square Domain uses H = 1,000,000 Pang. Exact symbolic and concrete numerical boundary fixtures are permitted; executable proof remains separate.
@@ -283,7 +283,7 @@ blockquote{margin:36px 0;padding:30px 36px;border-left:3px solid #d4a938;backgro
   <div class="status-card">
     <h3>Still Open</h3>
     <p>
-      Numerical value of H; final numerical edge coordinates; concrete just-inside / just-outside canonical fixtures tied to one selected H; final vector identifiers, corpus packaging, and canonical publication/adoption.
+      Final numerical edge fixture records; concrete just-inside / just-outside fixtures using adopted H; final vector identifiers, corpus packaging, and publication/adoption of the vector corpus. The Specification capacity is resolved.
     </p>
   </div>
 </div>

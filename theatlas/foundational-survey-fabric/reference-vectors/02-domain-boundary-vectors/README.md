@@ -264,7 +264,7 @@ A compatible later version must preserve established classifications.
 
 The Domain's geometry and closure are defined.
 
-The numerical capacity is not.
+The numerical capacity is adopted: H = 1,000,000 Pang.
 
 Therefore:
 
@@ -282,7 +282,7 @@ canonical just-inside / just-outside numeric fixtures
     -> use adopted H = 1,000,000 Pang; executable proof remains separate
 ```
 
-No Reference Vector may select a convenient number for `H` merely to make the corpus easier to write. Reference Vectors demonstrate the governing Specification; they do not close FMD-04B.
+No Reference Vector may select a convenient number for `H` merely to make the corpus easier to write. Reference Vectors demonstrate the governing Specification; FMD-04B is resolved by the adopted authority, not by a vector corpus.
 
 ---
 
@@ -372,13 +372,7 @@ inclusive boundary semantics
 deterministic inside / boundary / outside relation
 ```
 
-The remaining blocker is narrower:
-
-```text
-numerical H
-```
-
-Accordingly, Section 02 can now support exact symbolic and parameterized Reference Vectors without inventing the final Domain capacity.
+Numerical capacity is also resolved under the Canonical Adoption Act. Section 02 supports exact symbolic and parameterized Reference Vectors and concrete fixtures using adopted H; final fixture records and executable proof remain separate.
 
 ---
 
@@ -399,7 +393,7 @@ canonical publication/adoption process
 
 ## Architectural Boundary
 
-> **Survey Domain Limit Vectors prove the mathematical boundary behavior selected by the Specification. They do not select the unresolved numerical Domain capacity, define World membership, or infer an exterior beyond the FSF Survey Domain.**
+> **Survey Domain Limit Vectors prove the mathematical boundary behavior selected by the Specification. They do not select or alter the adopted numerical Domain capacity, define World membership, or infer an exterior beyond the FSF Survey Domain.**
 
 ---
 

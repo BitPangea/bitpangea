@@ -1,5 +1,7 @@
 # Foundational Survey Fabric — Production Handoff Closure Audit
 
+> **Historical record — superseded standing, not active normative authority.** The audit below is preserved as originally written. Its open H, FMD-04B, Specification identity/adoption and Spatial Ground Gate B statements describe an earlier closure assessment, not current standing. FSF-SPEC-1.0 adopts H = 1,000,000 Pang and closes the identified FSF handoff blockers. See the [Canonical Adoption Act](../review/consolidation/FSF_STEP11_INSTITUTIONAL_ADOPTION_2026-10-05/FSF_SPEC_1_0_Canonical_Adoption_Act_2026-10-05.md), the [institutional closure addendum](../review/consolidation/FSF_STEP11_INSTITUTIONAL_ADOPTION_2026-10-05/foundational-survey-fabric-closure-audit_STEP11_INSTITUTIONAL_CLOSED.md) (concluding updated standing), and the [subsequent Spatial Ground Gate B reevaluation](../review/consolidation/SG_STEP12_GATE_B_REEVALUATION_2026-10-05/SG_Gate_B_Reevaluation_Day131_2026-10-05.md). No reserved mathematical capability is admitted by this notice. The original audit is preserved in Git at the frozen Q1 baseline.
+
 **BitPangea · The Atlas · Foundational Survey Fabric**  
 **Record Type:** Consolidation / Closure Audit  
 **Repository Path:** `foundational-survey-fabric/review/consolidation/foundational-survey-fabric-closure-audit.md`  
