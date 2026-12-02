@@ -451,13 +451,10 @@ The following principles remain intact:
 The complete serialization and identity system still requires:
 
 ```text
-final top-level FSF Specification identifier
-complete Specification-version identifier syntax
 compatibility declaration syntax
 future multi-representation precedence rules if another normative encoding is adopted
 serialization rules for future geometry types
 integrity algorithm selection if formally required
-adoption/version governance procedure
 ```
 
 These are separate from the now-selected core FSF-CJSON representation.

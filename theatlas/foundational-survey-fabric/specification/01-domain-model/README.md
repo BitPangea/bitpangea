@@ -221,7 +221,7 @@ The following previously open matters are now filled by candidate mathematics:
 ```text
 exact coordinate mathematics  -> CRPC
 exact Domain geometry         -> closed axis-aligned square
-exact numerical bounds        -> parameterized as ±H; numerical H OPEN
+exact numerical bounds        -> ±1,000,000 Pang (adopted)
 boundary inclusion            -> included
 origin relationship           -> midpoint of bounds, normalized to (0,0)
 Domain membership test        -> exact coordinate inequalities
