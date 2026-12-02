@@ -1,5 +1,8 @@
 # Foundational Survey Fabric — Specification 07
 
+> **Governing standing:** FSF-SPEC-1.0 — Canonically adopted Mandatory Core. The adopted computable Mandatory Core governs. Broader computability obligations and universal quantitative complexity ceilings remain reserved. Technical reproducibility and institutional authority remain distinct. The retained candidate-era text below is historical design wording wherever it conflicts with the adopted profile; the Canonical Adoption Act governs. No reserved capability is adopted by this editorial notice. [Canonical Adoption Act](/theatlas/foundational-survey-fabric/review/consolidation/FSF_STEP11_INSTITUTIONAL_ADOPTION_2026-10-05/FSF_SPEC_1_0_Canonical_Adoption_Act_2026-10-05.md).
+
+
 ## Computability Rules
 
 **Institution:** The Atlas · Foundational Survey Fabric  

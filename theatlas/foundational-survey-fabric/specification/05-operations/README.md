@@ -1,5 +1,8 @@
 # Foundational Survey Fabric — Specification 05
 
+> **Governing standing:** FSF-SPEC-1.0 — Canonically adopted Mandatory Core. The adopted exact core operations govern only within their established scope. General Boolean/composite outputs and general non-rational measurement closure remain reserved. No additional operation is admitted by this notice. The retained candidate-era text below is historical design wording wherever it conflicts with the adopted profile; the Canonical Adoption Act governs. No reserved capability is adopted by this editorial notice. [Canonical Adoption Act](/theatlas/foundational-survey-fabric/review/consolidation/FSF_STEP11_INSTITUTIONAL_ADOPTION_2026-10-05/FSF_SPEC_1_0_Canonical_Adoption_Act_2026-10-05.md).
+
+
 ## Canonical Operations
 
 **Institution:** The Atlas · Foundational Survey Fabric  

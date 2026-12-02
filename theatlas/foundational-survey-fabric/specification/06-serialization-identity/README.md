@@ -1,5 +1,8 @@
 # Foundational Survey Fabric — Specification 06
 
+> **Governing standing:** FSF-SPEC-1.0 — Canonically adopted Mandatory Core. FSF-SPEC-1.0 is the adopted Specification identity; FSF-CJSON-1.0 is the canonical interchange identity. Earlier statements that the identifier or adoption procedure remain unselected are superseded by Adoption Act §§1–5. The retained candidate-era text below is historical design wording wherever it conflicts with the adopted profile; the Canonical Adoption Act governs. No reserved capability is adopted by this editorial notice. [Canonical Adoption Act](/theatlas/foundational-survey-fabric/review/consolidation/FSF_STEP11_INSTITUTIONAL_ADOPTION_2026-10-05/FSF_SPEC_1_0_Canonical_Adoption_Act_2026-10-05.md).
+
+
 ## Serialization and Specification Identity
 
 **Institution:** The Atlas · Foundational Survey Fabric  
