@@ -7,8 +7,8 @@
 
 **Institution:** The Atlas · Foundational Survey Fabric  
 **Specification Section:** 06  
-**Status:** Candidate Mathematics Integrated — Core Serialization Selected  
-**Canonical Adoption:** Not yet performed
+**Status:** FSF-SPEC-1.0 — Adopted Mandatory Core; extended capabilities reserved  
+**Canonical Adoption:** Adopted within the Mandatory Core
 
 ---
 
@@ -506,7 +506,7 @@ This `README.md` preserves repository-facing serialization rules, FMD traceabili
 ## Standing
 
 ```text
-SPECIFICATION 06 — CANDIDATE MATHEMATICS INTEGRATED
+SPECIFICATION 06 — ADOPTED MANDATORY CORE
 
 PRIMARY CANONICAL MACHINE FORMAT — FSF-CJSON-1.0
 ENCODING — UTF-8
@@ -522,12 +522,12 @@ GEOMETRY NORMALIZATION BEFORE SERIALIZATION — REQUIRED
 SAME NORMALIZED MEANING -> SAME CANONICAL BYTES — REQUIRED
 
 PUBLIC ADDRESS GRAMMAR — SEPARATE / OPEN
-FINAL TOP-LEVEL FSF SPECIFICATION IDENTIFIER — OPEN
+TOP-LEVEL FSF SPECIFICATION IDENTIFIER — FSF-SPEC-1.0
 FUTURE NORMATIVE ENCODING PRECEDENCE — OPEN IF NEEDED
 INTEGRITY ALGORITHM — OPEN / ABOVE SPATIAL MATHEMATICS
 
 CORE SERIALIZATION — READY FOR CONFORMANCE WORK
-FORMAL ADOPTION — NOT YET PERFORMED
+MANDATORY CORE — CANONICALLY ADOPTED
 ```
 
 ---

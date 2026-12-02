@@ -7,8 +7,8 @@
 
 **Institution:** The Atlas · Foundational Survey Fabric  
 **Specification Section:** 01  
-**Status:** Candidate Mathematics Integrated  
-**Canonical Adoption:** Not yet performed
+**Status:** FSF-SPEC-1.0 — Adopted Mandatory Core; extended capabilities reserved  
+**Canonical Adoption:** Adopted within the Mandatory Core
 
 ---
 
@@ -50,11 +50,11 @@ origin = (0,0)
 
 The Domain boundary is included.
 
-**FMD-04A — geometry / boundary — is resolved at candidate level.**
+**FMD-04A — geometry / boundary — resolved.**
 
-**FMD-04B — numerical half-span H — remains OPEN.**
+**FMD-04B — numerical half-span H — resolved.**
 
-The earlier ±1,000,000 Pang value is a superseded working candidate and is not canonical.
+The adopted half-span is 1,000,000 Pang (Adoption Act §6).
 
 A candidate Point:
 
@@ -125,7 +125,7 @@ The origin is mathematical only and carries no civic, cultural, geographic, poli
 FMD-04 now separates two questions:
 
 - **FMD-04A — geometry / boundary:** resolved as one closed axis-aligned square centered at `(0,0)`;
-- **FMD-04B — numerical Domain capacity:** open.
+- **FMD-04B — numerical Domain capacity:** resolved.
 
 The parameterized candidate Domain is:
 
@@ -136,7 +136,7 @@ H > 0
 
 Boundary inclusion, symmetry, and exact validity semantics are integrated here.
 
-The numerical value of `H` is not yet selected and shall not be inferred from the superseded ±1,000,000 Pang working candidate.
+The adopted numerical value of `H` is 1,000,000 Pang.
 
 ---
 
@@ -246,11 +246,10 @@ The following original architectural rules remain intact:
 
 ## Remaining Open Matters
 
-Specification 01 has one remaining production-relevant Domain question: the numerical Survey Domain half-span `H`.
+The production-relevant numerical Domain question is resolved by the Adoption Act.
 
 In addition, the complete FSF Specification still has open work elsewhere, including:
 
-- numerical Survey Domain half-span `H`;
 - canonical public address grammar;
 - canonical angular representation;
 - exact general distance scalar closure;
@@ -318,18 +317,18 @@ This `README.md` preserves the repository-facing mathematical summary, integrati
 ## Standing
 
 ```text
-SPECIFICATION 01 — CANDIDATE DOMAIN GEOMETRY INTEGRATED
+SPECIFICATION 01 — ADOPTED MANDATORY CORE
 DOMAIN — FINITE CLOSED AXIS-ALIGNED SQUARE
 COORDINATES — CRPC
 BOUNDS — [-H,+H] × [-H,+H]
-NUMERICAL HALF-SPAN H — OPEN
+NUMERICAL HALF-SPAN H — 1,000,000 PANG
 ORIGIN — (0,0)
 DOMAIN BOUNDARY — INCLUDED
 DOMAIN VALIDITY — EXACT / PARAMETERIZED
 SURVEY DOMAIN = WORLD — FALSE
 MANDATORY GRID / SUBDIVISION — NONE
 PARENT / CHILD POINT SEMANTICS — NONE
-FORMAL ADOPTION — NOT YET PERFORMED
+MANDATORY CORE — CANONICALLY ADOPTED
 ```
 
 ---

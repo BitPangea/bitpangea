@@ -7,8 +7,8 @@
 
 **Institution:** The Atlas · Foundational Survey Fabric  
 **Specification Section:** 05  
-**Status:** Candidate Mathematics Integrated — Core Operations Only  
-**Canonical Adoption:** Not yet performed
+**Status:** FSF-SPEC-1.0 — Adopted Mandatory Core; extended capabilities reserved  
+**Canonical Adoption:** Adopted within the Mandatory Core
 
 ---
 
@@ -579,7 +579,7 @@ This `README.md` preserves repository-facing operation semantics, FMD traceabili
 ## Standing
 
 ```text
-SPECIFICATION 05 — CANDIDATE MATHEMATICS INTEGRATED
+SPECIFICATION 05 — ADOPTED MANDATORY CORE
 
 EXACT COMPARISON — SELECTED
 CANONICAL ORDERING — SELECTED
@@ -601,7 +601,7 @@ ARBITRARY ROTATION CLOSURE — OPEN
 GENERAL TRANSFORMATION OUTPUT CLOSURE — OPEN
 
 CORE OPERATIONS — READY FOR PROTOTYPE / CONFORMANCE WORK
-FULL SPECIFICATION 05 ADOPTION — NOT YET PERMITTED
+SPECIFICATION 05 — MANDATORY CORE ADOPTED; EXTENDED SCOPE RESERVED
 ```
 
 ---

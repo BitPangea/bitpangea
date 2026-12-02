@@ -7,8 +7,8 @@
 
 **Institution:** The Atlas · Foundational Survey Fabric  
 **Specification Section:** 07  
-**Status:** Candidate Mathematics Integrated — Computable Core Ready  
-**Canonical Adoption:** Not yet performed
+**Status:** FSF-SPEC-1.0 — Adopted Mandatory Core; extended capabilities reserved  
+**Canonical Adoption:** Adopted within the Mandatory Core
 
 ---
 
@@ -497,7 +497,7 @@ This `README.md` preserves repository-facing computability rules, FMD traceabili
 ## Standing
 
 ```text
-SPECIFICATION 07 — CANDIDATE MATHEMATICS INTEGRATED
+SPECIFICATION 07 — ADOPTED MANDATORY CORE
 
 FINITE CORE REPRESENTATION — SELECTED
 CRPC EXACTNESS — SELECTED
@@ -520,7 +520,7 @@ ARBITRARY ROTATION CLOSURE — OPEN
 GENERAL BOOLEAN OUTPUT CLOSURE — OPEN
 
 SOLVED CORE — READY FOR EXECUTABLE CONFORMANCE WORK
-FULL SPECIFICATION 07 ADOPTION — NOT YET PERMITTED
+SPECIFICATION 07 — MANDATORY CORE ADOPTED; EXTENDED SCOPE RESERVED
 ```
 
 ---

@@ -7,8 +7,8 @@
 
 **Institution:** The Atlas · Foundational Survey Fabric  
 **Specification Section:** 03  
-**Status:** Candidate Mathematics Integrated  
-**Canonical Adoption:** Not yet performed
+**Status:** FSF-SPEC-1.0 — Adopted Mandatory Core; extended capabilities reserved  
+**Canonical Adoption:** Adopted within the Mandatory Core
 
 ---
 
@@ -435,7 +435,7 @@ This `README.md` preserves repository-facing reference semantics, FMD traceabili
 ## Standing
 
 ```text
-SPECIFICATION 03 — CANDIDATE MATHEMATICS INTEGRATED
+SPECIFICATION 03 — ADOPTED MANDATORY CORE
 
 POINT REFERENCE MEANING — EXACT
 REFERENCE FRAME — ABSOLUTE GLOBAL FSF FRAME
@@ -450,7 +450,7 @@ SILENT SNAPPING — PROHIBITED
 CANONICAL MACHINE SERIALIZATION — FSF-CJSON-1.0
 PUBLIC CANONICAL ADDRESS GRAMMAR — OPEN
 ADDRESS DISPLAY / COMPACT SYNTAX — OPEN
-FORMAL ADOPTION — NOT YET PERFORMED
+MANDATORY CORE — CANONICALLY ADOPTED
 ```
 
 ---

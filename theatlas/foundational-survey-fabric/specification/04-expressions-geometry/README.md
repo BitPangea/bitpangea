@@ -7,8 +7,8 @@
 
 **Institution:** The Atlas · Foundational Survey Fabric  
 **Specification Section:** 04  
-**Status:** Candidate Mathematics Integrated — Core Polygonal Geometry  
-**Canonical Adoption:** Not yet performed
+**Status:** FSF-SPEC-1.0 — Adopted Mandatory Core; extended capabilities reserved  
+**Canonical Adoption:** Adopted within the Mandatory Core
 
 ---
 
@@ -584,7 +584,7 @@ This `README.md` preserves repository-facing geometry semantics, FMD traceabilit
 ## Standing
 
 ```text
-SPECIFICATION 04 — CANDIDATE MATHEMATICS INTEGRATED
+SPECIFICATION 04 — ADOPTED MANDATORY CORE
 
 POINT — SELECTED
 SEGMENT — SELECTED
@@ -612,7 +612,7 @@ CURVE PRIMITIVES — NOT SELECTED
 ARBITRARY ROTATION CLOSURE — OPEN
 
 CORE POLYGONAL GEOMETRY — READY FOR PROTOTYPE / CONFORMANCE WORK
-FORMAL ADOPTION — NOT YET PERFORMED
+MANDATORY CORE — CANONICALLY ADOPTED
 ```
 
 ---

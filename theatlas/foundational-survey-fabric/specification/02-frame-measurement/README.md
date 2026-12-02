@@ -7,8 +7,8 @@
 
 **Institution:** The Atlas · Foundational Survey Fabric  
 **Specification Section:** 02  
-**Status:** Candidate Mathematics Integrated — Partial Measurement Closure  
-**Canonical Adoption:** Not yet performed
+**Status:** FSF-SPEC-1.0 — Adopted Mandatory Core; extended capabilities reserved  
+**Canonical Adoption:** Adopted within the Mandatory Core
 
 ---
 
@@ -374,7 +374,7 @@ This `README.md` preserves repository-facing mathematical summary, FMD traceabil
 ## Standing
 
 ```text
-SPECIFICATION 02 — CANDIDATE MATHEMATICS INTEGRATED
+SPECIFICATION 02 — ADOPTED MANDATORY CORE
 
 PANG — ESTABLISHED
 SQUARE PANG — ESTABLISHED
@@ -400,7 +400,7 @@ GENERAL EXACT PATH / BOUNDARY LENGTH — OPEN
 ARBITRARY ROTATION CLOSURE — OPEN
 
 CORE PRODUCTION FRAME — READY FOR PROTOTYPE USE
-FULL SPECIFICATION 02 ADOPTION — NOT YET PERMITTED
+SPECIFICATION 02 — MANDATORY CORE ADOPTED; EXTENDED SCOPE RESERVED
 ```
 
 ---
