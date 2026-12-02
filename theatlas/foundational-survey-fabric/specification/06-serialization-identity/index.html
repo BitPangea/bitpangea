@@ -239,10 +239,10 @@ h1{
 
 <div class="req-intro">
 <p>
-  This section translates accepted Foundational Survey Fabric requirements into the specification rules for serialization and specification identity. It now incorporates the candidate mathematical design selected through Formal Mathematical Decisions FMD-01 through FMD-09 where those decisions resolve canonical machine representation, deterministic normalization, exact numeric encoding, representation equivalence, and compatibility-preserving evolution.
+  This section translates accepted Foundational Survey Fabric requirements into the specification rules for serialization and specification identity. It now incorporates the mathematical design underlying the adopted core, developed through Formal Mathematical Decisions FMD-01 through FMD-09 where those decisions resolve canonical machine representation, deterministic normalization, exact numeric encoding, representation equivalence, and compatibility-preserving evolution.
 </p>
 <p>
-  The candidate core now selects <strong>FSF-CJSON-1.0</strong> as the primary canonical machine-readable serialization for the current Point / Segment / SCPE geometry profile. This closes the principal machine-interchange question for the solved core, while preserving the distinction between mathematical meaning, canonical bytes, Specification identity, future compatible encodings, and any public human-readable address grammar.
+  The adopted core now selects <strong>FSF-CJSON-1.0</strong> as the primary canonical machine-readable serialization for the current Point / Segment / SCPE geometry profile. This closes the principal machine-interchange question for the solved core, while preserving the distinction between mathematical meaning, canonical bytes, Specification identity, future compatible encodings, and any public human-readable address grammar.
 </p>
 </div>
 
@@ -266,7 +266,7 @@ h1{
   <div class="spec-label">06.1 · Primary Canonical Serialization</div>
   <h2>FSF-CJSON-1.0</h2>
   <p>
-    The current candidate core uses <strong>FSF-CJSON-1.0</strong> as the primary canonical machine-readable representation for supported FSF geometry.
+    The adopted core uses <strong>FSF-CJSON-1.0</strong> as the primary canonical machine-readable representation for supported FSF geometry.
   </p>
   <p>
     Canonical FSF-CJSON shall be encoded as compact UTF-8 JSON with no byte-order mark and no insignificant whitespace. Canonical exact coordinate values shall not use JSON numeric literals.
@@ -295,7 +295,7 @@ h1{
   <div class="spec-label">06.3 · Canonical Geometry Encoding</div>
   <h2>Typed Point, Segment, and SCPE Structures</h2>
   <p>
-    The current candidate format defines canonical typed representations for <strong>Point</strong>, <strong>Segment</strong>, and <strong>SCPE</strong> geometry.
+    The adopted format defines canonical typed representations for <strong>Point</strong>, <strong>Segment</strong>, and <strong>SCPE</strong> geometry.
   </p>
   <p>
     Geometry shall be normalized under FMD-07 before serialization. Segment endpoint order and SCPE traversal/start-vertex order therefore enter serialization already canonicalized rather than being corrected by the serializer.
@@ -449,7 +449,7 @@ h1{
 
 <div class="status-grid">
   <div class="status-card">
-    <h3>Integrated Candidate Mathematics</h3>
+    <h3>Integrated Adopted Mathematics</h3>
     <p>
       FSF-CJSON-1.0 as primary canonical machine representation; compact UTF-8 canonical bytes; exact CRPC object encoding; deterministic key order; duplicate-key rejection; normalized geometry before serialization; Point / Segment / SCPE typed structures; same normalized meaning yielding identical canonical bytes; versioned format identity.
     </p>
@@ -457,7 +457,7 @@ h1{
   <div class="status-card">
     <h3>Still Open in the Specification</h3>
     <p>
-      Future additional normative encodings and precedence rules; integrity algorithms above spatial mathematics unless formally required; and serialization for future geometry types remain reserved.
+      Complete compatibility-declaration syntax beyond the minimum identification requirements of Adoption Act §5; future additional normative encodings and precedence rules; integrity algorithms above spatial mathematics unless formally required; and serialization for future geometry types remain open.
     </p>
   </div>
 </div>

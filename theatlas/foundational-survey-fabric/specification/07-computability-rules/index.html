@@ -241,10 +241,10 @@ h1{
 
 <div class="req-intro">
 <p>
-  This section translates accepted Foundational Survey Fabric requirements into the specification rules for computability. It now incorporates the candidate mathematical design selected through Formal Mathematical Decisions FMD-01 through FMD-09 wherever those decisions resolve finite exact representation, canonical precision, primitive geometry, deterministic validation, normalization, serialization, and implementation-independent canonical output.
+  This section translates accepted Foundational Survey Fabric requirements into the specification rules for computability. It now incorporates the mathematical design underlying the adopted core, developed through Formal Mathematical Decisions FMD-01 through FMD-09 wherever those decisions resolve finite exact representation, canonical precision, primitive geometry, deterministic validation, normalization, serialization, and implementation-independent canonical output.
 </p>
 <p>
-  The candidate core is now sufficiently deterministic for executable prototype and Conformance work across CRPC coordinates, Point / Segment / SCPE geometry, exact predicates, canonical normalization, FSF-CJSON-1.0 serialization, and ECEM precision semantics. The full computability specification remains intentionally incomplete where the broader FSF mathematics are still open, including general composition closure, exact non-rational measurement scalars, arbitrary rotation closure, final complexity limits, and the complete canonical error taxonomy.
+  The adopted core is now sufficiently deterministic for executable prototype and Conformance work across CRPC coordinates, Point / Segment / SCPE geometry, exact predicates, canonical normalization, FSF-CJSON-1.0 serialization, and ECEM precision semantics. The full computability specification remains intentionally incomplete where the broader FSF mathematics are still open, including general composition closure, exact non-rational measurement scalars, arbitrary rotation closure, final complexity limits, and the complete canonical error taxonomy.
 </p>
 </div>
 
@@ -260,7 +260,7 @@ h1{
     FMD-01 supplies exact finite CRPC coordinate representation. FMD-05 defines the current minimal primitive geometry. FMD-06 supplies exact deterministic predicates and validation. FMD-07 supplies canonical normalization. FMD-08 supplies deterministic canonical serialization. FMD-09 supplies exact precision and compatibility semantics.
   </p>
   <p>
-    FMD-02 through FMD-04 provide the inherited frame, origin, and Survey Domain validity envelope. Together, these decisions now define a computable candidate core that can be independently implemented and tested without floating-point tolerance or hidden state.
+    FMD-02 through FMD-04 provide the inherited frame, origin, and Survey Domain validity envelope. Together, these decisions now define a computable adopted core that can be independently implemented and tested without floating-point tolerance or hidden state.
   </p>
 </section>
 
@@ -312,7 +312,7 @@ h1{
   <div class="spec-label">07.5 · Minimal Primitive Set</div>
   <h2>Point · Segment · SCPE</h2>
   <p>
-    The current candidate computable core uses the smallest selected primitive set:
+    The adopted computable core uses the smallest selected primitive set:
     <strong>Point</strong>, <strong>Segment</strong>, and <strong>Simple Closed Polygonal Extent (SCPE)</strong>.
   </p>
   <p>
@@ -349,7 +349,7 @@ h1{
   <div class="spec-label">07.8 · Deterministic Termination</div>
   <h2>Core Canonical Operations Must Finish</h2>
   <p>
-    For valid finite inputs in the current candidate core, parsing, CRPC normalization, Domain validation, Point / Segment / SCPE validation, exact predicates, normalization, and FSF-CJSON-1.0 serialization shall deterministically terminate.
+    For valid finite inputs in the adopted core, parsing, CRPC normalization, Domain validation, Point / Segment / SCPE validation, exact predicates, normalization, and FSF-CJSON-1.0 serialization shall deterministically terminate.
   </p>
   <p>
     Canonical interpretation shall not depend on indefinite convergence or implementation-specific approximation.
@@ -441,7 +441,7 @@ h1{
   <div class="spec-label">07.16 · Prototype and Conformance Readiness</div>
   <h2>The Solved Core May Now Be Implemented and Attacked</h2>
   <p>
-    The current candidate core is sufficiently deterministic to support executable validators, Reference Vectors, independent reimplementation, cross-implementation comparison, and adversarial testing for CRPC, Point / Segment / SCPE geometry, exact predicates, normalization, and FSF-CJSON-1.0.
+    The adopted core is sufficiently deterministic to support executable validators, Reference Vectors, independent reimplementation, cross-implementation comparison, and adversarial testing for CRPC, Point / Segment / SCPE geometry, exact predicates, normalization, and FSF-CJSON-1.0.
   </p>
   <p>
     This readiness applies only to the solved profile. It does not imply that unresolved full-FSF operations have become canonical by omission.
@@ -461,7 +461,7 @@ h1{
 
 <div class="status-grid">
   <div class="status-card">
-    <h3>Integrated Candidate Computability</h3>
+    <h3>Integrated Adopted Computability</h3>
     <p>
       Finite CRPC representation; exact Point / Segment / SCPE core; deterministic validation and predicates; canonical normalization; exact-or-invalid behavior; ECEM precision semantics; lossless/lossy distinction; hidden-state independence; deterministic termination for the solved core; FSF-CJSON-1.0 canonical output; independent implementation readiness.
     </p>

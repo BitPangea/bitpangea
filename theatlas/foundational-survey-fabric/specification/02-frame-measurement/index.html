@@ -238,10 +238,10 @@ h1{
 
 <div class="req-intro">
 <p>
-  This section translates accepted Foundational Survey Fabric requirements into the specification rules for canonical frame and measurement. It now incorporates the candidate mathematical design selected through Formal Mathematical Decisions FMD-01 through FMD-09 wherever those decisions directly resolve frame, coordinate, origin, orientation, area, or precision questions.
+  This section translates accepted Foundational Survey Fabric requirements into the specification rules for canonical frame and measurement. It now incorporates the mathematical design underlying the adopted core, developed through Formal Mathematical Decisions FMD-01 through FMD-09 wherever those decisions directly resolve frame, coordinate, origin, orientation, area, or precision questions.
 </p>
 <p>
-  Several measurement obligations remain intentionally open. The candidate mathematics now resolve exact coordinate representation, axis meaning, handedness, positive rotation, origin placement, rational-coordinate polygon area, and precision semantics. They do <strong>not</strong> yet resolve the canonical angular unit, exact general straight-distance scalar representation, exact general path or boundary-length scalar representation, or arbitrary exact rotation closure. Those remain visible Specification gates.
+  Several measurement obligations remain intentionally open. The adopted core now resolves exact coordinate representation, axis meaning, handedness, positive rotation, origin placement, rational-coordinate polygon area, and precision semantics. They do <strong>not</strong> yet resolve the canonical angular unit, exact general straight-distance scalar representation, exact general path or boundary-length scalar representation, or arbitrary exact rotation closure. Those remain visible Specification gates.
 </p>
 </div>
 
@@ -276,7 +276,7 @@ h1{
     Pang defines spatial scale. It does not define Parcel identity, Survey-cell identity, display scale, physical-world distance, or ultimate spatial precision. One Pang shall have the same exact canonical meaning everywhere within the Survey Domain.
   </p>
   <p>
-    Under the current candidate precision model, sub-Pang position is represented through exact CRPC fractions rather than through a mandatory hierarchy of named subunits.
+    Under the adopted precision model, sub-Pang position is represented through exact CRPC fractions rather than through a mandatory hierarchy of named subunits.
   </p>
 </section>
 
@@ -413,7 +413,7 @@ h1{
     Canonical Survey references and Pang-based position, spatial separation, area, and extent shall remain exactly and reproducibly related.
   </p>
   <p>
-    The current candidate position model uses CRPC coordinates and Exact Coordinate Extension rather than a mandatory hierarchical precision system. A future canonical address grammar must resolve deterministically to that same exact Survey meaning.
+    The adopted position model uses CRPC coordinates and Exact Coordinate Extension rather than a mandatory hierarchical precision system. A future canonical address grammar must resolve deterministically to that same exact Survey meaning.
   </p>
 </section>
 
@@ -424,7 +424,7 @@ h1{
     Derived views may rotate, mirror, translate, zoom, enlarge, compress, or otherwise transform presentation, but no derived transformation may redefine canonical orientation, Pang scale, or authoritative Survey position.
   </p>
   <p>
-    Translation by exact CRPC offsets and uniform scaling by positive rational factors preserve CRPC coordinates. Arbitrary rotation may generate non-rational coordinates and therefore is not yet closed as a canonical-position operation under the current candidate mathematics.
+    Translation by exact CRPC offsets and uniform scaling by positive rational factors preserve CRPC coordinates. Arbitrary rotation may generate non-rational coordinates and therefore is not yet closed as a canonical-position operation under the mathematics of the adopted core.
   </p>
   <p>
     One Pang remains one Pang everywhere, regardless of how a higher-layer view represents it.
@@ -433,7 +433,7 @@ h1{
 
 <div class="status-grid">
   <div class="status-card">
-    <h3>Integrated Candidate Mathematics</h3>
+    <h3>Integrated Adopted Mathematics</h3>
     <p>
       Pang and square Pang; CRPC coordinates; tuple order (x,y); +x Panoris, -x Panvel, +y Pankor, -y Panvath; origin (0,0); one right-handed global frame; counterclockwise positive rotation; exact orientation determinant; exact rational polygon area; ECEM sub-Pang precision.
     </p>
