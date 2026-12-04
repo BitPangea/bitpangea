@@ -26,7 +26,7 @@ It does not assign ownership, World membership, institutional identity, function
 
 ---
 
-## Current Candidate Primitive Set
+## Current Adopted Primitive Set
 
 The current minimal canonical geometry core is:
 
@@ -157,7 +157,7 @@ Specification 04 does not redefine Domain geometry.
 
 ### FMD-05 — Canonical Primitive Geometry
 
-**Directly relevant — fully integrated at candidate level.**
+**Directly relevant — integrated within the adopted core.**
 
 Selected:
 

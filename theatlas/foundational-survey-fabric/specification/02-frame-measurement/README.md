@@ -28,9 +28,9 @@ The section owns canonical scale, axis meaning, origin, handedness, rotational o
 
 ---
 
-## Current Candidate Frame
+## Current Adopted Frame
 
-The current integrated candidate uses:
+The adopted frame uses:
 
 ```text
 tuple order: (x,y)
@@ -89,7 +89,7 @@ General Euclidean distance and arbitrary rotations can require irrational exact 
 
 ### FMD-02 — Canonical Frame and Handedness
 
-**Directly relevant — fully integrated at candidate level.**
+**Directly relevant — integrated within the adopted core.**
 
 Selected:
 
@@ -235,7 +235,7 @@ The previous page correctly established the obligations for:
 
 Those obligations remain.
 
-The following previously open matters are now resolved at candidate-design level:
+The following previously open matters are now resolved within the adopted core:
 
 ```text
 exact coordinate representation -> CRPC
@@ -346,7 +346,7 @@ tx, ty are exact rational Pang offsets
 
 This preserves CRPC coordinates, orientation, handedness, and exact geometry.
 
-Therefore Specification 02 now supplies enough candidate frame mathematics for the selected Spatial Ground production placement path even though the complete measurement system remains open.
+Therefore Specification 02 now supplies the adopted frame mathematics required for the selected Spatial Ground production placement path even though the complete measurement system remains open.
 
 ---
 

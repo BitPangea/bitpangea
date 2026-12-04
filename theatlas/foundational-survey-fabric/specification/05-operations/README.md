@@ -20,7 +20,7 @@ Its governing principle is:
 
 > **At the Survey layer, equal means equal. Tolerance belongs above.**
 
-The current candidate mathematics close a substantial operational core.
+The adopted mathematics define a bounded operational core.
 
 They do **not** yet close the entire operation algebra.
 
@@ -135,7 +135,7 @@ polygon validity
 connectedness
 ```
 
-These are now candidate operational rules rather than merely future requirements.
+These operational rules govern within the adopted Mandatory Core scope; additional operation signatures are not admitted by this summary.
 
 ---
 
@@ -316,7 +316,7 @@ It is not canonical equivalence.
 
 For CRPC SCPE geometry, polygon area is exactly rational through shoelace mathematics.
 
-This portion is closed at candidate level.
+This portion is resolved within the adopted core scope.
 
 ### Straight Distance
 

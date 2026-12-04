@@ -26,7 +26,7 @@ This section is the bridge between formal mathematics and executable proof.
 
 ## Current Computable Core
 
-The current candidate profile is sufficiently deterministic to implement and test:
+The adopted profile is sufficiently deterministic to implement and test:
 
 ```text
 CRPC parsing and normalization
@@ -206,7 +206,7 @@ Compatible successor capability may expand without changing old meanings.
 
 Every canonical object in the current core must have finite representation.
 
-The current candidate does not require infinite decimal expansions or unrestricted real-number encodings.
+The adopted core does not require infinite decimal expansions or unrestricted real-number encodings.
 
 Finite exactness is achieved through:
 

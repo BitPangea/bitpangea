@@ -26,9 +26,9 @@ The central architectural boundary is equally important:
 
 ---
 
-## Current Candidate Serialization
+## Current Adopted Serialization
 
-The current candidate core selects:
+The adopted core selects:
 
 ```text
 FSF-CJSON-1.0
@@ -248,7 +248,7 @@ It may not move established place.
 
 ## Canonical Byte Rules
 
-The current candidate requires:
+The adopted core requires:
 
 ```text
 encoding          = UTF-8
@@ -277,7 +277,7 @@ except where a future governed type explicitly defines otherwise.
 
 ## Canonical Geometry Package
 
-The current candidate permits a top-level typed geometry package carrying supported normalized geometry under:
+The adopted profile permits a top-level typed geometry package carrying supported normalized geometry under:
 
 ```text
 FSF-CJSON-1.0

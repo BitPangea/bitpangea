@@ -24,9 +24,9 @@ The Survey Domain establishes where canonical Survey reference is possible. It d
 
 ---
 
-## Current Candidate Mathematical Model
+## Current Adopted Mathematical Model
 
-The current integrated candidate selects one finite, closed, connected, two-dimensional Survey Domain.
+The adopted core defines one finite, closed, connected, two-dimensional Survey Domain.
 
 The Domain is an axis-aligned square centered on the permanent canonical origin and parameterized by one exact positive CRPC half-span:
 
@@ -120,14 +120,14 @@ The origin is mathematical only and carries no civic, cultural, geographic, poli
 
 ### FMD-04 — Survey Domain Geometry and Dimensions
 
-**Directly relevant — partially integrated as candidate Specification content.**
+**Directly relevant — integrated within the adopted Specification scope.**
 
 FMD-04 now separates two questions:
 
 - **FMD-04A — geometry / boundary:** resolved as one closed axis-aligned square centered at `(0,0)`;
 - **FMD-04B — numerical Domain capacity:** resolved.
 
-The parameterized candidate Domain is:
+The parameterized Domain model is:
 
 ```text
 D_H = [-H,+H] × [-H,+H]
@@ -216,7 +216,7 @@ The pre-integration page correctly established:
 
 Those provisions remain valid.
 
-The following previously open matters are now filled by candidate mathematics:
+The following previously open matters are now resolved within the adopted mathematics:
 
 ```text
 exact coordinate mathematics  -> CRPC
@@ -257,11 +257,11 @@ In addition, the complete FSF Specification still has open work elsewhere, inclu
 - arbitrary exact rotation / transformation closure;
 - general composition and Boolean-result closure;
 - operation-domain and output closure;
-- Specification identity and compatibility details;
+- outstanding compatibility declaration details (the Specification identity is adopted);
 - governed complexity limits;
 - general closed-set / arbitrary-difference compatibility.
 
-These open matters do not alter the candidate Domain model defined here.
+These open matters do not alter the adopted Domain model defined here.
 
 ---
 

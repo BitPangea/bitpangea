@@ -25,13 +25,13 @@ The section now distinguishes two things that were previously open together:
 1. the **mathematical meaning** of canonical Point reference; and
 2. the **public address grammar** used to present or exchange that meaning.
 
-The first is now substantially resolved at candidate-design level.
+The first is now resolved within the adopted reference core.
 
 The second remains open.
 
 ---
 
-## Current Candidate Reference Model
+## Current Adopted Reference Model
 
 A valid canonical Point reference denotes:
 
@@ -199,7 +199,7 @@ N(N(G)) = N(G)
 
 **Relevant — integrated with an explicit boundary.**
 
-The current candidate machine serialization is:
+The adopted machine serialization is:
 
 ```text
 FSF-CJSON-1.0
@@ -270,7 +270,7 @@ The previous Specification correctly established:
 
 Those principles remain.
 
-The following matters previously described as open are now resolved at candidate-design level:
+The following matters previously described as open are now resolved within the adopted core:
 
 ```text
 coordinate-vs-hierarchical Point semantics
@@ -335,7 +335,7 @@ The exact syntax by which an address form identifies its governing Specification
 
 ### Governed Complexity Limits
 
-The current candidate permits finite exact rational representation, but final parser and canonical complexity limits remain to be specified.
+The adopted core permits finite exact rational representation, but final parser and canonical complexity limits remain to be specified.
 
 ### Optional Derived Subdivision Syntax
 
