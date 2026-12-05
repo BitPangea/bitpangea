@@ -38,7 +38,7 @@ README path:
 
 ## Purpose
 
-Geometry Vectors prove exact agreement on the candidate Foundational Survey Fabric geometry model.
+Geometry Vectors prove exact agreement on the adopted Foundational Survey Fabric geometry model.
 
 The current executable surface includes:
 
@@ -404,7 +404,7 @@ The earlier Geometry Vectors page stated that the primitive set, extent represen
 
 That is no longer the current standing.
 
-The candidate Specification now supplies:
+The adopted Specification supplies:
 
 ```text
 Point
@@ -435,7 +435,7 @@ Remaining Section 05 work includes:
 ```text
 general Boolean/composite result geometry
 future geometry families
-final numerical Domain-edge fixtures after H selection
+final numerical Domain-edge fixture records using adopted H
 final vector identifiers
 final fixture packaging
 canonical publication/adoption process

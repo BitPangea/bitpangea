@@ -393,7 +393,7 @@ The governing rule remains:
 
 ## Relationship to Serialization
 
-The candidate production sequence is:
+The adopted canonical serialization sequence is:
 
 ```text
 exact mathematical Point / geometry

@@ -40,7 +40,7 @@ README path:
 
 Serialization Vectors prove exact canonical interchange for supported Foundational Survey Fabric objects.
 
-The current candidate interchange profile is:
+The adopted interchange profile is:
 
 ```text
 FSF-CJSON-1.0
@@ -75,7 +75,7 @@ The mathematical object exists independently of its machine representation.
 
 ## FSF-CJSON-1.0
 
-FSF-CJSON-1.0 is the current candidate canonical JSON-based interchange profile for the supported FSF core.
+FSF-CJSON-1.0 is the adopted canonical JSON-based interchange profile for the supported FSF core.
 
 It is intended to provide:
 
@@ -412,7 +412,7 @@ Serialization Vectors continue to derive especially from Requirements Findings:
 
 The earlier page correctly stated that actual serialization fixtures could not exist while the interchange model, field ordering, schema, byte representation, and normalization procedures were unresolved.
 
-That is no longer the current candidate standing.
+That is no longer the standing of the adopted interchange core.
 
 The Specification now provides:
 

@@ -5,7 +5,7 @@
 **The Atlas · The Architecture · Foundational Survey Fabric · Conformance**  
 **Section:** 06 — Serialization Compatibility  
 **Scope:** Canonical Interchange Compatibility  
-**Status:** FSF-CJSON-1.0 Candidate Profile Integrated  
+**Status:** FSF-CJSON-1.0 Adopted Canonical Profile  
 **Governing Specification:** FSF-SPEC-1.0 — canonically adopted Mandatory Core; this document does not independently certify implementation conformance.
 
 This directory contains **Conformance Section 06 — Serialization Compatibility** for the BitPangea **Foundational Survey Fabric**.
@@ -54,7 +54,7 @@ or:
 multiple governed normative encodings
 ```
 
-That question is now resolved for the current solved candidate profile.
+That question is now resolved for the adopted profile.
 
 The integrated Specification selects:
 
@@ -62,7 +62,7 @@ The integrated Specification selects:
 FSF-CJSON-1.0
 ```
 
-as the current candidate canonical machine representation for:
+as the adopted canonical machine representation for:
 
 ```text
 CRPC
@@ -110,7 +110,7 @@ A syntactically valid JSON object is not automatically a valid canonical FSF obj
 
 ## FSF-CJSON-1.0
 
-The current candidate canonical representation uses:
+The adopted canonical representation uses:
 
 ```text
 UTF-8
@@ -440,7 +440,7 @@ The complete machine-readable error taxonomy remains open.
 
 ## Future-Encoding Boundary
 
-FSF-CJSON-1.0 is the current candidate canonical representation.
+FSF-CJSON-1.0 is the adopted canonical representation.
 
 That does not mean:
 
@@ -594,7 +594,7 @@ Now:
 
 ```text
 FSF-CJSON-1.0
-    -> current candidate canonical format
+    -> adopted canonical format
     -> directly testable
 ```
 
@@ -632,7 +632,7 @@ FOUNDATIONAL SURVEY FABRIC — CONFORMANCE
 
 SECTION 06 — SERIALIZATION COMPATIBILITY
 
-FSF-CJSON-1.0 — CURRENT CANDIDATE CANONICAL FORMAT
+FSF-CJSON-1.0 — ADOPTED CANONICAL FORMAT
 CRPC STRUCTURED ENCODING — REQUIRED
 VALIDATE → NORMALIZE → SERIALIZE — REQUIRED
 DETERMINISTIC PARSING — REQUIRED

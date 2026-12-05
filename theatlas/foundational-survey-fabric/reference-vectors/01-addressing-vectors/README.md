@@ -62,7 +62,7 @@ They do not create missing mathematics.
 
 ## Current Addressing Model
 
-The current candidate coordinate scalar is the exact reduced rational Pang coordinate:
+The adopted coordinate scalar is the exact reduced rational Pang coordinate:
 
 ```text
 q = n/d Pang
@@ -268,7 +268,7 @@ final canonical publication/adoption process
 
 ## Architectural Boundary
 
-> **Reference Vectors demonstrate the address semantics selected by the Specification. They do not choose unresolved address semantics or numerical Domain capacity on the Specification's behalf.**
+> **Reference Vectors demonstrate the address semantics selected by the Specification. They do not choose unresolved address semantics or alter the adopted numerical Domain capacity on the Specification's behalf.**
 
 ---
 

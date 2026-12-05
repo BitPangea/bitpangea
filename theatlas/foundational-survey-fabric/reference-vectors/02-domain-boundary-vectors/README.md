@@ -54,13 +54,13 @@ Survey validity versus World membership
 
 Reference Vectors demonstrate the Specification.
 
-They do not select unresolved numerical capacity.
+They do not select or alter the adopted numerical capacity.
 
 ---
 
 ## Current Survey Domain Model
 
-The candidate Survey Domain is:
+The governing Survey Domain is:
 
 ```text
 D_H = {(x,y) : -H ≤ x ≤ H and -H ≤ y ≤ H}
@@ -361,7 +361,7 @@ The earlier page correctly stated that Survey Domain vectors could not be finali
 
 That condition has changed.
 
-The candidate Specification now establishes:
+The adopted Specification establishes:
 
 ```text
 closed square Domain
