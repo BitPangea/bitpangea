@@ -46,7 +46,7 @@ and
 the exact result form
 ```
 
-The current candidate mathematics support a meaningful but incomplete measurement corpus.
+The adopted core mathematics support a meaningful but incomplete measurement corpus.
 
 Executable now:
 
@@ -357,7 +357,7 @@ The earlier page treated nearly all measurement mathematics as unresolved.
 
 That standing is now too broad.
 
-The candidate Specification now supports exact Reference Vectors for:
+The adopted Specification supports exact Reference Vectors for:
 
 ```text
 CRPC coordinate arithmetic

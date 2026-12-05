@@ -65,7 +65,7 @@ They do not invent unresolved arbitrary-rotation mathematics.
 
 ## Canonical Frame
 
-The candidate canonical frame is:
+The adopted canonical frame is:
 
 ```text
 +x = Panoris = East
@@ -209,7 +209,7 @@ The convention is already testable even though the final angular unit remains op
 
 ## Orientation-Preserving Placement
 
-The candidate placement model permits:
+The restricted placement model permits:
 
 ```text
 positive uniform scale
@@ -354,7 +354,7 @@ were unresolved.
 
 That is no longer accurate for all four.
 
-The candidate Specification now defines:
+The adopted Specification defines:
 
 ```text
 native direction / axis mapping

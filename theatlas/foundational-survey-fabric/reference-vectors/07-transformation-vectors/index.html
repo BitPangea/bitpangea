@@ -111,10 +111,10 @@ blockquote{margin:36px 0;padding:30px 36px;border-left:3px solid #d4a938;backgro
 
 <div class="req-intro">
 <p>
-  <strong>Transformation Vectors</strong> define exact executable cases proving the transformation behavior that is already closed by the current candidate Specification, while preserving an explicit boundary around arbitrary rotation and any transformation whose exact result type is not yet governed.
+  <strong>Transformation Vectors</strong> define exact executable cases proving the transformation behavior that is defined within the restricted scope of the Specification, while preserving an explicit boundary around arbitrary rotation and any transformation whose exact result type is not yet governed.
 </p>
 <p>
-  The current candidate mathematics support exact translation by CRPC vectors, positive uniform scaling by exact factors where the result remains representable, identity transformation, inverse translation and inverse positive uniform scale, deterministic composition of those supported operations, and preservation of canonical orientation under translation and positive uniform scaling.
+  The restricted transformation mathematics support exact translation by CRPC vectors, positive uniform scaling by exact factors where the result remains representable, identity transformation, inverse translation and inverse positive uniform scale, deterministic composition of those supported operations, and preservation of canonical orientation under translation and positive uniform scaling.
 </p>
 <p>
   The final angular unit and universal arbitrary-angle rotation model remain open. Reflection also reverses handedness and therefore cannot be treated as an orientation-preserving canonical placement transformation. Reference Vectors shall prove the supported transformation core without inventing missing rotation or reflection semantics.
@@ -130,7 +130,7 @@ blockquote{margin:36px 0;padding:30px 36px;border-left:3px solid #d4a938;backgro
   <div class="spec-label">07.0 · Current Transformation Model</div>
   <h2>A Restricted Exact Transformation Core Is Defined</h2>
   <p>
-    The present candidate transformation core supports exact operations that preserve the Foundational Survey Fabric's canonical frame and exact coordinate semantics.
+    The restricted transformation model supports exact operations that preserve the Foundational Survey Fabric's canonical frame and exact coordinate semantics.
   </p>
   <p>
     The directly testable core includes <strong>translation</strong>, <strong>positive uniform scaling</strong>, identity cases, inverses of those supported transformations, deterministic composition, and orientation preservation.
@@ -169,7 +169,7 @@ blockquote{margin:36px 0;padding:30px 36px;border-left:3px solid #d4a938;backgro
   <div class="spec-label">07.3 · Positive Uniform Scale Vectors</div>
   <h2>Uniform Positive Scaling Preserves Orientation</h2>
   <p>
-    Where supported by the candidate placement model, positive uniform scaling applies one exact positive scale factor to both canonical axes.
+    Where supported by the restricted placement model, positive uniform scaling applies one exact positive scale factor to both canonical axes.
   </p>
   <p>
     Reference Vectors shall prove that the same factor is applied consistently to x and y, preserving handedness and avoiding the distortion introduced by nonuniform scale.
@@ -205,7 +205,7 @@ blockquote{margin:36px 0;padding:30px 36px;border-left:3px solid #d4a938;backgro
   <div class="spec-label">07.6 · Inverse Uniform Scale Vectors</div>
   <h2>Invertible Positive Scale Must Restore Exact Meaning</h2>
   <p>
-    Where a positive uniform scale factor and its reciprocal are both exactly representable under the governing candidate mathematics, scaling and then applying the exact inverse scale shall restore the original canonical geometry.
+    Where a positive uniform scale factor and its reciprocal are both exactly representable under the applicable exact mathematics, scaling and then applying the exact inverse scale shall restore the original canonical geometry.
   </p>
   <p>
     Fixtures shall remain within the exact representational and Survey Domain constraints of the Specification.
@@ -252,7 +252,7 @@ blockquote{margin:36px 0;padding:30px 36px;border-left:3px solid #d4a938;backgro
     Translation and supported positive uniform scaling shall preserve exact CRPC meaning whenever the resulting coordinates remain within the supported exact representation.
   </p>
   <p>
-    Any implementation that substitutes floating approximation for an exact supported result fails the candidate exactness contract.
+    Any implementation that substitutes floating approximation for an exact supported result fails the applicable exactness contract.
   </p>
 </section>
 
@@ -330,7 +330,7 @@ blockquote{margin:36px 0;padding:30px 36px;border-left:3px solid #d4a938;backgro
   <div class="spec-label">Reference Vector Integration Standing</div>
   <h2>Transformation Is Partially Closed, Not Universally Closed</h2>
   <p>
-    The original page correctly deferred the corpus while transformation notation, scaling rules, and orientation mathematics were unresolved. The current candidate Specification now supports a restricted exact transformation core.
+    The original page correctly deferred the corpus while transformation notation, scaling rules, and orientation mathematics were unresolved. The Specification defines a restricted exact transformation model; this does not establish universal transformation closure or admit additional operation signatures.
   </p>
   <p>
     Section 07 can therefore move into executable fixtures for translation, positive uniform scale, identity, inverse, composition, orientation preservation, and Survey-domain validity. Arbitrary rotation, reflection as canonical placement, and distorting affine transformations remain outside the present closed profile.

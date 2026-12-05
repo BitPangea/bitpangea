@@ -368,7 +368,7 @@ Normalization Vectors continue to derive especially from Requirements Findings:
 
 The previous page said that the exact address grammar, geometry primitives, ordering rules, normative serialization, and normalization algorithms were unresolved.
 
-That is no longer the current standing for the candidate core.
+That is no longer the standing of the adopted core.
 
 The Specification now supplies:
 

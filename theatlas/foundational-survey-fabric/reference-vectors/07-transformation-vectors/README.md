@@ -38,7 +38,7 @@ README path:
 
 ## Purpose
 
-Transformation Vectors prove the exact transformation behavior that is already defined by the candidate Specification.
+Transformation Vectors prove the restricted exact transformation behavior defined by the Specification.
 
 The current directly testable profile includes:
 
@@ -362,7 +362,7 @@ The earlier page treated transformation notation, scaling, angular behavior, and
 
 That is no longer fully accurate.
 
-The candidate Specification now supports a restricted exact core:
+The Specification defines the following restricted exact transformation behavior:
 
 ```text
 translation
