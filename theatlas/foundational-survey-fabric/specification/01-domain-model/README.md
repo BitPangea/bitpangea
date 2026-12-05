@@ -1,6 +1,6 @@
 # Foundational Survey Fabric — Specification 01
 
-> **Governing standing:** FSF-SPEC-1.0 — Canonically adopted Mandatory Core. H = 1,000,000 Pang; D = [−1,000,000,+1,000,000]²; P = [−500,000,+500,000]². FMD-04A and FMD-04B are resolved. Earlier statements below that H is open or not canonical are superseded. The retained candidate-era text below is historical design wording wherever it conflicts with the adopted profile; the Canonical Adoption Act governs. No reserved capability is adopted by this editorial notice. [Canonical Adoption Act](/theatlas/foundational-survey-fabric/review/consolidation/FSF_STEP11_INSTITUTIONAL_ADOPTION_2026-10-05/FSF_SPEC_1_0_Canonical_Adoption_Act_2026-10-05.md).
+> **Governing standing:** FSF-SPEC-1.0 — Canonically adopted Mandatory Core. H = 1,000,000 Pang; D = [−1,000,000,+1,000,000]²; P = [−500,000,+500,000]². FMD-04A and FMD-04B are resolved. The parameter H in the equations denotes the adopted half-span, not an unselected capacity or a choice of alternative canonical Domains. Adoption Act §6 governs the adopted mathematics and §7 preserves reserved capabilities. Historical design comparisons explain the derivation of the current model; they do not establish additional normative rules. [Canonical Adoption Act](/theatlas/foundational-survey-fabric/review/consolidation/FSF_STEP11_INSTITUTIONAL_ADOPTION_2026-10-05/FSF_SPEC_1_0_Canonical_Adoption_Act_2026-10-05.md).
 
 
 ## Survey Domain and Ground Model
