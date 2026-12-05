@@ -335,7 +335,7 @@ may be the required cross-encoding result even though bytes differ.
 
 ## Mathematical, Representation, Format, and Specification Identity
 
-The candidate lineage model distinguishes:
+The governing lineage model distinguishes:
 
 ```text
 mathematical identity

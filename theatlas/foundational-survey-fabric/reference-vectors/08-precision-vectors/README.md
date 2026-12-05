@@ -48,7 +48,7 @@ implementation capacity
 lossy derived output
 ```
 
-The current candidate precision core is based upon:
+The adopted precision core is based upon:
 
 ```text
 CRPC
@@ -355,7 +355,7 @@ Precision Vectors continue to derive especially from Requirements Findings:
 
 The earlier page correctly avoided selecting a precision mechanism.
 
-That is no longer the current candidate standing.
+That is no longer the standing of the adopted precision core.
 
 The Specification now provides:
 

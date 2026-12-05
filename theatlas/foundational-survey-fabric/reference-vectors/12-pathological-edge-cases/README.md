@@ -38,7 +38,7 @@ README path:
 
 ## Purpose
 
-Pathological Edge Cases attack the hardest boundaries of the candidate Foundational Survey Fabric.
+Pathological Edge Cases attack the hardest boundaries of the adopted Foundational Survey Fabric core.
 
 They are designed to expose:
 
@@ -465,7 +465,7 @@ Pathological Edge Cases continue to derive especially from Requirements Findings
 
 The previous page correctly reserved the final adversarial corpus because the mathematics, precision model, normalization, and normative interchange were not yet sufficiently closed.
 
-That condition has changed for the candidate core.
+That condition has changed for the adopted core.
 
 The current architecture now supplies adversarial targets across:
 

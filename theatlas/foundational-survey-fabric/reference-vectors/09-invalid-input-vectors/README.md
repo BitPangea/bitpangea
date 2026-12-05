@@ -388,7 +388,7 @@ Invalid-Input Vectors continue to derive especially from Requirements Findings:
 
 The earlier page stated that concrete invalid fixtures could not yet exist because grammar, precision, serialization, version identifiers, and error taxonomy were unresolved.
 
-That is no longer broadly accurate for the candidate core.
+That is no longer broadly accurate for the adopted core.
 
 The current Specification and Conformance architecture now provide concrete negative-test surfaces for:
 
