@@ -303,7 +303,6 @@ Compatibility applies only to already-defined canonical behavior.
 Current open examples include:
 
 ```text
-Survey Domain numerical half-span H
 general Boolean / composite output closure
 general union result closure
 general intersection-result closure
