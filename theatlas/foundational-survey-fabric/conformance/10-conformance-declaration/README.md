@@ -126,21 +126,21 @@ The purpose is to distinguish what was actually tested from materially different
 
 Every report must identify its governing baseline.
 
-A future formal record should include the applicable:
+Canonical Adoption Act §5 establishes the mandatory minimum:
+
+> Where a Conformance claim or governed artifact declares the applicable FSF standard, it SHALL identify at minimum:
 
 ```text
-FSF Specification version / compatibility identity
-Conformance profile
-serialization identity
+specification: FSF-SPEC-1.0
 ```
 
-For current serialization claims:
+> Where canonical machine serialization is claimed, it SHALL additionally identify:
 
 ```text
-FSF-CJSON-1.0
+serialization: FSF-CJSON-1.0
 ```
 
-should be identified explicitly.
+The report shall identify its applicable Conformance profile. Complete declaration schema and additional field syntax remain open; these minimum identifiers do not establish a final schema.
 
 The adopted top-level Specification identifier is FSF-SPEC-1.0 (Canonical Adoption Act §§1–2).
 
@@ -148,7 +148,7 @@ The adopted top-level Specification identifier is FSF-SPEC-1.0 (Canonical Adopti
 
 ## Mandatory Core Scope
 
-A report claiming current adopted Mandatory Core compatibility should identify proof for the applicable solved capabilities:
+A report claiming current adopted Mandatory Core compatibility shall identify proof for the applicable solved capabilities:
 
 ```text
 CRPC
@@ -159,7 +159,7 @@ SCPE validation
 exact core predicates
 canonical normalization
 ECEM
-FSF-CJSON-1.0
+FSF-CJSON-1.0 (where serialization compatibility is claimed)
 deterministic canonical output
 ```
 

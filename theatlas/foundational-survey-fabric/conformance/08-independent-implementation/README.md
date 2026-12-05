@@ -46,6 +46,8 @@ The original section correctly established independent implementation as a canon
 
 The integrated Specification now provides enough exact adopted behavior to make that requirement practically executable for the solved core.
 
+Adoption Act §6 establishes implementation-independent canonical results. Independent reproduction remains evidence under the applicable governed proof obligations; this does not establish a universal minimum implementation count for every Conformance claim. That count and its certification procedure remain open.
+
 Independent implementations can now attempt to reproduce:
 
 ```text
@@ -534,7 +536,7 @@ FOUNDATIONAL SURVEY FABRIC — CONFORMANCE
 
 SECTION 08 — INDEPENDENT IMPLEMENTATION REQUIREMENT
 
-ADOPTED PROFILE — INDEPENDENT IMPLEMENTATION REQUIRED
+ADOPTED PROFILE — INDEPENDENTLY IMPLEMENTABLE
 CRPC — REPRODUCIBLE
 POINT / SEGMENT / SCPE — REPRODUCIBLE
 CORE PREDICATES — REPRODUCIBLE
