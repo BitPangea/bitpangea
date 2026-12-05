@@ -44,7 +44,7 @@ README path:
 
 The original section correctly established independent implementation as a canonical-adoption evidence requirement.
 
-The integrated Specification now provides enough exact candidate behavior to make that requirement practically executable for the solved core.
+The integrated Specification now provides enough exact adopted behavior to make that requirement practically executable for the solved core.
 
 Independent implementations can now attempt to reproduce:
 
@@ -482,7 +482,7 @@ The previous page already correctly established:
 
 Those principles remain.
 
-The substantive change is that the solved candidate core now makes independent implementation actionable rather than merely future-facing.
+The substantive change is that the adopted core now makes independent implementation actionable rather than merely future-facing.
 
 Previously:
 
@@ -494,7 +494,7 @@ independent implementation
 Now:
 
 ```text
-solved candidate profile
+adopted profile
     -> sufficient for independent implementation attempts
     -> suitable for direct cross-implementation comparison
 ```
@@ -534,7 +534,7 @@ FOUNDATIONAL SURVEY FABRIC — CONFORMANCE
 
 SECTION 08 — INDEPENDENT IMPLEMENTATION REQUIREMENT
 
-SOLVED CANDIDATE PROFILE — INDEPENDENTLY IMPLEMENTABLE
+ADOPTED PROFILE — INDEPENDENT IMPLEMENTATION REQUIRED
 CRPC — REPRODUCIBLE
 POINT / SEGMENT / SCPE — REPRODUCIBLE
 CORE PREDICATES — REPRODUCIBLE

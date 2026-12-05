@@ -5,7 +5,7 @@
 **The Atlas · The Architecture · Foundational Survey Fabric · Conformance**  
 **Section:** 07 — Version Compatibility  
 **Scope:** Specification Evolution Compatibility  
-**Status:** Candidate Compatibility Baseline Defined  
+**Status:** Adopted Compatibility Baseline Defined  
 **Governing Specification:** FSF-SPEC-1.0 — canonically adopted Mandatory Core; this document does not independently certify implementation conformance.
 
 This directory contains **Conformance Section 07 — Version Compatibility** for the BitPangea **Foundational Survey Fabric**.
@@ -57,9 +57,9 @@ It may not mutate established canonical meaning.
 
 ---
 
-## Candidate Compatibility Baseline
+## Adopted Compatibility Baseline
 
-The current solved candidate profile provides concrete invariants future compatible evolution must preserve:
+The current adopted profile provides concrete invariants future compatible evolution must preserve:
 
 ```text
 CRPC exact meaning
@@ -214,7 +214,7 @@ A supposedly compatible version may not silently change an old exact result.
 
 ## FSF-CJSON-1.0 Compatibility
 
-The current candidate canonical machine representation is:
+The adopted canonical machine representation is:
 
 ```text
 FSF-CJSON-1.0
@@ -343,7 +343,7 @@ If BitPangea ever authorizes an intentionally incompatible successor, that trans
 
 ## Identity Separation Across Versions
 
-The candidate lineage model distinguishes:
+The governing lineage model distinguishes:
 
 ```text
 mathematical identity
@@ -367,7 +367,7 @@ A conformance claim should be scoped to a defined baseline.
 For example:
 
 ```text
-FSF candidate profile
+FSF adopted profile
 +
 Conformance profile
 +
@@ -492,21 +492,21 @@ The prior page already correctly established:
 
 Those principles remain.
 
-The main change is that the solved candidate profile now provides concrete invariants that future compatibility can test.
+The main change is that the adopted profile now provides concrete invariants that future compatibility can test.
 
 Previously:
 
 ```text
 compatibility doctrine
     -> defined
-concrete candidate baseline
+concrete adopted baseline
     -> largely abstract
 ```
 
 Now:
 
 ```text
-candidate core semantics
+adopted core semantics
     -> compatibility baseline
 
 FSF-CJSON-1.0

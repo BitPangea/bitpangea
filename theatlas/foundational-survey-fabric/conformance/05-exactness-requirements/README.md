@@ -44,7 +44,7 @@ README path:
 
 The original Exactness Requirements page correctly established the governing discipline against tolerance, approximation, hidden state, snapping, and undetected precision loss.
 
-The integrated Specification now provides enough exact candidate mathematics to make those requirements executable across the solved core:
+The integrated Specification now provides enough exact adopted mathematics to make those requirements executable across the solved core:
 
 ```text
 CRPC

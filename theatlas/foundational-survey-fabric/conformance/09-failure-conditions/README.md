@@ -44,7 +44,7 @@ README path:
 
 The original Failure Conditions page correctly defined the need to distinguish true implementation failure from unsupported capability and Specification ambiguity.
 
-The integrated Specification now makes many failure conditions directly executable for the solved candidate core.
+The integrated Specification now makes many failure conditions directly executable for the adopted core.
 
 That core includes:
 
@@ -552,7 +552,7 @@ The prior page already correctly established:
 
 Those principles remain.
 
-The major change is that the solved candidate profile now allows many of those failures to be described concretely in terms of:
+The major change is that the adopted profile now allows many of those failures to be described concretely in terms of:
 
 ```text
 CRPC

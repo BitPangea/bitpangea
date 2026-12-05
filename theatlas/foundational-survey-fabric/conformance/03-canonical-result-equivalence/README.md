@@ -71,9 +71,9 @@ the same canonical bytes
 
 The original page correctly established result equivalence as a requirement but left the formal comparison mechanics largely pending because the governing mathematics were not yet complete.
 
-That condition has changed for the solved candidate core.
+That condition has changed for the adopted core.
 
-The integrated Specification now defines exact candidate behavior for:
+The integrated Specification now defines exact adopted behavior for:
 
 ```text
 CRPC
@@ -533,7 +533,7 @@ equivalence proof
 Now:
 
 ```text
-solved candidate core
+adopted core
     -> exact comparison is executable
 
 open mathematics

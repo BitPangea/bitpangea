@@ -44,9 +44,9 @@ README path:
 
 The original Conformance 01 page correctly established the architecture of conformance classes but left the final mandatory scope abstract because the Specification mathematics were not yet sufficiently complete.
 
-That condition has changed for the solved candidate core.
+That condition has changed for the adopted core.
 
-Specification Sections 01–07 now define deterministic candidate behavior for:
+Specification Sections 01–07 now define deterministic adopted behavior for:
 
 ```text
 CRPC
@@ -109,7 +109,7 @@ deterministic canonical output
 independent reproducibility
 ```
 
-An implementation claiming compatibility with the solved candidate core must prove all mandatory behavior within that claimed scope.
+An implementation claiming compatibility with the adopted core must prove all mandatory behavior within that claimed scope.
 
 Optional capability cannot compensate for failure of the mandatory core.
 
@@ -243,7 +243,7 @@ For the current solved machine-interchange core:
 FSF-CJSON-1.0
 ```
 
-is the candidate canonical serialization format.
+is the adopted canonical serialization format.
 
 A serialization conformance claim must identify it explicitly.
 
@@ -361,7 +361,7 @@ Those principles remain.
 
 The substantive update is that the mandatory core is no longer purely abstract.
 
-The integrated Specification now provides enough exact rules to identify a testable candidate mandatory scope.
+The integrated Specification now provides enough exact rules to identify a testable adopted Mandatory Core scope.
 
 The page therefore no longer says that canonical vectors or serious class testing must wait generally for the Specification to become complete.
 
@@ -409,7 +409,7 @@ This remains fundamental.
 
 > **How does software prove that it correctly implements the Specification?**
 
-The integrated candidate core now permits that question to be answered executably for the solved profile.
+The integrated adopted core now permits that question to be answered executably for the solved profile.
 
 ---
 

@@ -556,7 +556,7 @@ The previous page already correctly established:
 
 Those principles remain.
 
-The main change is that Conformance Sections 01–09 and the integrated candidate Specification now give the evidence model much more concrete content.
+The main change is that Conformance Sections 01–09 and the integrated adopted Specification now give the evidence model much more concrete content.
 
 Previously:
 
@@ -570,7 +570,7 @@ most executable evidence
 Now:
 
 ```text
-candidate core evidence
+evidence for the adopted core
     -> structurally definable now
 
 final schemas and lifecycle

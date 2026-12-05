@@ -99,7 +99,7 @@ blockquote{margin:36px 0;padding:30px 36px;border-left:3px solid #d4a938;backgro
   <strong>Validation Behavior</strong> defines the required canonical judgment an implementation must make when presented with a Survey reference, geometry expression, precision expression, canonical serialization, or other foundational spatial input.
 </p>
 <p>
-  The integrated Specification now makes the solved candidate validation surface concrete. Conforming software can therefore be required to distinguish <strong>canonical valid</strong>, <strong>valid noncanonical</strong>, and <strong>invalid</strong> inputs across CRPC, Point, Segment, SCPE, exact predicates, normalization, ECEM semantics, and FSF-CJSON-1.0.
+  The integrated Specification now makes the adopted core validation surface concrete. Conforming software can therefore be required to distinguish <strong>canonical valid</strong>, <strong>valid noncanonical</strong>, and <strong>invalid</strong> inputs across CRPC, Point, Segment, SCPE, exact predicates, normalization, ECEM semantics, and FSF-CJSON-1.0.
 </p>
 <p>
   Validation may recognize exact canonical truth, normalize equivalent valid representation where the Specification permits it, or reject invalid input. It shall not guess missing meaning, repair invalid geometry, substitute approximate values, or manufacture canonical behavior for Specification-open mathematics.
@@ -176,7 +176,7 @@ blockquote{margin:36px 0;padding:30px 36px;border-left:3px solid #d4a938;backgro
   <div class="spec-label">04.5 · Domain Validation</div>
   <h2>Reject Reference Outside the Governed Survey Domain</h2>
   <p>
-    A mathematically structured coordinate or geometry whose required spatial content falls outside the governed Survey Domain shall fail Domain validation according to the applicable Specification rules. Under the current candidate model, the Domain is <strong>D<sub>H</sub> = {(x,y) : -H ≤ x ≤ H and -H ≤ y ≤ H}</strong>.
+    A mathematically structured coordinate or geometry whose required spatial content falls outside the governed Survey Domain shall fail Domain validation according to the applicable Specification rules. Under the adopted Domain model, the Domain is <strong>D<sub>H</sub> = {(x,y) : -H ≤ x ≤ H and -H ≤ y ≤ H}</strong>.
   </p>
   <p>
     It shall not be reinterpreted as Exterior, neighboring territory, alternate World-space, or another semantic category merely because its syntax can be parsed.
@@ -364,7 +364,7 @@ blockquote{margin:36px 0;padding:30px 36px;border-left:3px solid #d4a938;backgro
 
 <section class="spec-card">
   <div class="spec-label">Conformance Integration Standing</div>
-  <h2>Validation Has Moved From General Principle to Exact Candidate Behavior</h2>
+  <h2>Validation of the Adopted Core Is Exact</h2>
   <p>
     The original section correctly required deterministic acceptance, normalization, and rejection. The integrated Specification now provides enough exact mathematics to define those classifications concretely for the solved Mandatory Core.
   </p>

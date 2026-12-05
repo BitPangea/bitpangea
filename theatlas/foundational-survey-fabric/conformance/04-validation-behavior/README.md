@@ -44,7 +44,7 @@ README path:
 
 The original Validation Behavior page correctly established the acceptance / normalization / rejection architecture but left many concrete validation mechanics dependent on future Specification mathematics.
 
-The solved candidate core now provides enough deterministic mathematics to make validation executable for:
+The adopted core now provides enough deterministic mathematics to make validation executable for:
 
 ```text
 CRPC
@@ -185,7 +185,7 @@ only then higher-layer membership
 
 The Domain’s numerical capacity is governed by the applicable Specification state; Conformance does not independently select or alter it.
 
-Under the current candidate model:
+Under the adopted Domain model:
 
 ```text
 D_H = {(x,y) : -H ≤ x ≤ H and -H ≤ y ≤ H}
@@ -523,7 +523,7 @@ The previous page correctly established:
 
 Those principles remain.
 
-The substantive change is that the integrated Specification now supplies exact candidate rules for the current primitive and serialization profile.
+The substantive change is that the integrated Specification now supplies exact adopted rules for the current primitive and serialization profile.
 
 Previously:
 
@@ -537,7 +537,7 @@ exact mechanics
 Now:
 
 ```text
-solved candidate core
+adopted core
     -> executable validation
 
 open mathematics
